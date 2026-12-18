@@ -197,3 +197,31 @@ class SourceRuns:
 
     def save(self) -> None:
         _atomic_write(self.path, dict(sorted(self.records.items())))
+
+
+class DeferredStore:
+    """state/deferred.json: jobs found but not enriched yet (detail request capped or blocked).
+
+    They are merged back into the next run's fetched jobs, so nothing is sent without a description
+    just because LinkedIn throttled us.
+    """
+
+    def __init__(self, path: Path):
+        self.path = Path(path)
+        self.records: dict[str, dict] = {}
+
+    def load(self) -> None:
+        self.records = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {}
+
+    def add(self, job: Job, attempts: int, now: datetime | None = None) -> None:
+        prev = self.records.get(job.uid, {})
+        self.records[job.uid] = {"job": job.to_dict(), "attempts": attempts,
+                                 "first": prev.get("first") or _now(now).isoformat()}
+
+    def pop_all(self) -> list[tuple[Job, int]]:
+        out = [(Job.from_dict(r["job"]), int(r.get("attempts", 0))) for r in self.records.values()]
+        self.records = {}
+        return out
+
+    def save(self) -> None:
+        _atomic_write(self.path, dict(sorted(self.records.items())))

@@ -18,7 +18,11 @@ _SPECIAL_TITLE = re.compile(
     r"\b(back[- ]?end|front[- ]?end|devops|sre|qa|tester|testing|quality|data|machine learning|ml|ai|"
     r"security|network|database|dba|embedded|java|\.net|dotnet|php|python|react|angular|vue|node(\.?js)?|"
     r"golang|ruby|salesforce|sap|erp|support|sysadmin|system admin\w*|cloud|game|unity|wordpress|"
-    r"automation|bi|etl|scrum|product|ui/?ux|designer)\b", re.IGNORECASE)
+    r"automation|bi|etl|scrum|product|ui/?ux|designer|odoo|dynamics|d365|crm|consultant|sharepoint|"
+    r"servicenow|oracle|power ?(apps|platform|bi)|operations|mainframe|cobol|rpa|uipath|magento|shopify)\b",
+    re.IGNORECASE)
+# generic engineering titles; used when there is no description to judge the stack from
+_GENERIC_TITLE = re.compile(r"\b(software|developer|engineer|programmer|full[- ]?stack|sde|swe)\b", re.IGNORECASE)
 _FLUTTER = re.compile(r"\bflutter\b", re.IGNORECASE)
 _DART = re.compile(r"\bdart\b", re.IGNORECASE)
 _NATIVE = {"Kotlin", "Swift", "Java", "Objective-C", "Jetpack Compose", "SwiftUI", "React Native"}
@@ -43,6 +47,8 @@ def detect_track(job: Job) -> Track:
         return "gap"
     if flutter_desc:
         return "flutter"
+    if not desc.strip():  # title-only: only clearly generic engineering titles count as SE
+        return "se" if _GENERIC_TITLE.search(title) else "gap"
     found = find_skills(text)
     if not found:
         return "se" if len(desc) < 300 else "gap"

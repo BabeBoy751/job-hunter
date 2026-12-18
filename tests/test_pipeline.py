@@ -62,8 +62,12 @@ def job(sid: str, title: str, location: str = "Cairo, Egypt", desc: str = "", so
                posted_at=NOON - timedelta(hours=hours_ago))
 
 
-FLUTTER = job("f1", "Flutter Developer", desc="Build apps with Flutter and Dart.")
-SE = job("s1", "Software Engineer", "Giza, Egypt", "Join our team.", hours_ago=2)
+# realistic descriptions: a CV is only tailored when the job has >= 200 chars of description
+PAD = (" You will join a small product team, ship features every sprint, review pull requests, write"
+       " clean and tested code, and help release our apps to Google Play and the App Store. Hybrid work"
+       " from our office, flexible hours, and a yearly learning budget.")
+FLUTTER = job("f1", "Flutter Developer", desc="Build apps with Flutter and Dart." + PAD)
+SE = job("s1", "Software Engineer", "Giza, Egypt", "Join our team." + PAD, hours_ago=2)
 GAP = job("g1", "Backend Engineer", desc="Java Spring Kafka", hours_ago=3)
 REJECTED = job("r1", "Flutter Developer", "Mansoura, Egypt", "Flutter", company="Far Co")
 
@@ -185,10 +189,16 @@ def test_broken_enrich_and_blocked_enrich_keep_jobs(env):
             self.enriched.append(job.uid)
             raise SourceBlocked("429")
 
-    src = BlockingEnrich("fake", [FLUTTER, SE])
+    bare = [job("f1", "Flutter Developer"), job("s1", "Software Engineer", hours_ago=2)]
+    src = BlockingEnrich("fake", bare)
     s = run(env, [src])
     assert src.enriched == ["fake:f1"]  # stopped enriching after the block
-    assert s["sent"] == 2
+    assert s["sent"] == 0  # not sent without a description: deferred to the next run
+    assert sorted(state(root, "deferred.json")) == ["fake:f1", "fake:s1"]
+    ok = FakeSource("fake", [])  # next run: source no longer returns them, enrich works
+    s = run(env, [ok], now=NOON + timedelta(minutes=61))
+    assert s["sent"] == 2 and sorted(ok.enriched) == ["fake:f1", "fake:s1"]
+    assert state(root, "deferred.json") == {}
 
 
 def test_outside_active_hours_exits_without_sending(env):
@@ -203,7 +213,8 @@ def test_rejected_job_goes_to_seen_and_is_not_enriched_again(env):
     root, _ = env
     src = FakeSource("fake", [REJECTED, FLUTTER])
     s = run(env, [src])
-    assert s["sent"] == 1 and src.enriched == ["fake:r1", "fake:f1"]
+    # FLUTTER already has a full description -> no detail request spent on it
+    assert s["sent"] == 1 and src.enriched == ["fake:r1"]
     assert "fake:r1" in state(root, "seen.json")
 
     src2 = FakeSource("fake", [REJECTED, FLUTTER])
@@ -310,6 +321,41 @@ def test_block_during_enrich_starts_backoff(env):
 
     li_job = job("l1", "Flutter Developer", desc="Flutter", source="linkedin")
     s = run(env, [BlockingEnrich("linkedin", [li_job])])
-    assert s["sent"] == 1 and s["sources"]["linkedin"]["blocked"] == 1
+    assert s["sent"] == 0 and s["sources"]["linkedin"]["blocked"] == 1
     s = run(env, [BlockingEnrich("linkedin", [SE])], now=NOON + timedelta(minutes=30))
     assert s["sources"]["linkedin"]["skipped"] == "backoff"
+
+
+def test_enrich_cap_defers_the_rest(env):
+    root, _ = env
+    bare = [job(f"l{i}", f"Flutter Developer {i}", source="linkedin") for i in range(8)]
+    src = FakeSource("linkedin", bare)
+    s = run(env, [src])
+    assert len(src.enriched) == 6 and s["sent"] == 6
+    assert len(state(root, "deferred.json")) == 2
+
+
+def test_deferred_job_is_sent_title_only_when_too_old(env):
+    root, _ = env
+
+    class BlockingEnrich(FakeSource):
+        def enrich(self, client, job):
+            raise SourceBlocked("429")
+
+    old = job("o1", "Flutter Developer", source="linkedin", hours_ago=21)
+    s = run(env, [BlockingEnrich("linkedin", [old, job("n1", "Software Engineer", source="linkedin")])])
+    # o1's detail request is blocked -> deferred; n1 is deferred behind it. Nothing sent yet.
+    assert s["sent"] == 0
+    s = run(env, [FakeSource("fake", [])], now=NOON + timedelta(minutes=30))  # linkedin still in backoff
+    # o1 is now 21.5h old -> sent title-only without CV; n1 waits
+    assert s["sent"] == 1
+    assert list(state(root, "deferred.json")) == ["linkedin:n1"]
+
+
+def test_job_without_description_gets_no_cv(env):
+    root, _ = env
+    src = FakeSource("fake", [job("x1", "Software Engineer")])
+    src.enrich = lambda client, j: j  # enrich returns nothing new
+    s = run(env, [src])
+    assert s["sent"] == 1 and s["pending"] == 0
+    assert state(root, "pending.json") == []

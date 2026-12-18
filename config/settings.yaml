@@ -16,6 +16,8 @@ search:
     interval_minutes: 0                  # 0 = every run
     location: Egypt
     geo_id: "106155005"                  # Egypt
+    enrich_max_per_run: 6                # job-detail requests per run; the rest wait for the next run
+    enrich_delay_seconds: [4, 6]         # random pause between detail requests
   workable:
     enabled: true
     interval_minutes: 0

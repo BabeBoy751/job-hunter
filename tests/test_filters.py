@@ -98,3 +98,24 @@ def test_classify():
     assert classify(J(loc="Alexandria"), {"filters": {"cities": ["Cairo"]}}) is None
     assert classify(J(title="Sales Engineer"), {}) is None
     assert classify(J(loc="Dubai"), {}) is None
+
+
+import pytest as _pytest
+from jobhunter.models import Job as _Job
+from jobhunter.filters.role_match import detect_track as _detect_track
+
+
+@_pytest.mark.parametrize("title,expected", [
+    ("Senior Odoo Developer", "gap"),
+    ("MS DYNAMICS 365 CRM - Senior Technical Consultant", "gap"),
+    ("Support Operations Engineer, EGYPT", "gap"),
+    ("SAP ABAP Developer", "gap"),
+    ("Full Stack Developer", "se"),
+    ("Software Engineer", "se"),
+    ("2027 Software Dev Engineer Intern - Cairo, Egypt", "se"),
+    ("Flutter Developer", "flutter"),
+    ("Mobile Developer", "flutter"),
+])
+def test_title_only_track(title, expected):
+    job = _Job(source="linkedin", source_id="1", url="", title=title, company="X", location="Cairo")
+    assert _detect_track(job) == expected

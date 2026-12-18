@@ -21,7 +21,7 @@ from jobhunter.mail import sender
 from jobhunter.mail.composer import build_subject, compose_cv_followup, compose_job_email
 from jobhunter.models import Job, LLMUnavailable, SourceBlocked, TailoredCV, normalize_text
 from jobhunter.report import stats
-from jobhunter.state import PendingStore, SeenStore, SentStore, SourceRuns, _atomic_write, _read, dedupe_batch
+from jobhunter.state import DeferredStore, PendingStore, SeenStore, SentStore, SourceRuns, _atomic_write, _read, dedupe_batch
 from jobhunter.tailoring.llm import LLM
 
 log = logging.getLogger("jobhunter")
@@ -31,6 +31,16 @@ TRACK_ORDER = {"flutter": 0, "se": 1, "gap": 2}
 RUNS_KEEP = 200
 SEEN_DAYS = 3
 SENT_DAYS = 90
+# a job is tailored only when it has a real description to tailor against
+MIN_DESCRIPTION_CHARS = 200
+# deferred (not yet enriched) jobs are sent title-only after this many runs or this age
+DEFER_MAX_RUNS = 6
+DEFER_MAX_AGE_HOURS = 20
+DEFAULT_ENRICH_CAP = {"linkedin": 6}
+
+
+def has_description(job: Job) -> bool:
+    return len((job.description or "").strip()) >= MIN_DESCRIPTION_CHARS
 
 Tailor = Callable[[Job, Path, Path, LLM], TailoredCV]
 Send = Callable[..., str]
@@ -153,6 +163,8 @@ class Hunt:
     llm_down: bool = False
     enrich_blocked: set = field(default_factory=set)
     cvs_left: int = 0
+    runs: SourceRuns | None = None
+    defer_attempts: dict = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         self.state_dir = self.root / "state"
@@ -165,7 +177,8 @@ class Hunt:
         self.sent = SentStore(self.state_dir / "sent.json")
         self.pending = PendingStore(self.state_dir / "pending.json")
         self.seen = SeenStore(self.state_dir / "seen.json")
-        for s in (self.sent, self.pending, self.seen):
+        self.deferred = DeferredStore(self.state_dir / "deferred.json")
+        for s in (self.sent, self.pending, self.seen, self.deferred):
             s.load()
         self.sent.prune(SENT_DAYS, now=self.now)
         self.seen.prune(SEEN_DAYS, now=self.now)
@@ -174,6 +187,28 @@ class Hunt:
         self.sent.save()
         self.pending.save()
         self.seen.save()
+        self.deferred.save()
+
+    def take_deferred(self) -> list[Job]:
+        jobs = []
+        for job, attempts in self.deferred.pop_all():
+            self.defer_attempts[job.uid] = attempts
+            jobs.append(job)
+        return jobs
+
+    def _enrich_cap(self, name: str) -> int | None:
+        cfg = ((self.settings.get("search", {}) or {}).get(name, {}) or {})
+        cap = cfg.get("enrich_max_per_run", DEFAULT_ENRICH_CAP.get(name))
+        return None if cap is None else int(cap)
+
+    def _give_up_waiting(self, job: Job) -> bool:
+        if self.defer_attempts.get(job.uid, 0) >= DEFER_MAX_RUNS:
+            return True
+        if job.posted_at is not None:
+            now = self.now or datetime.now(timezone.utc)
+            posted = job.posted_at if job.posted_at.tzinfo else job.posted_at.replace(tzinfo=timezone.utc)
+            return (now - posted).total_seconds() > DEFER_MAX_AGE_HOURS * 3600
+        return False
 
     # -- tailoring ------------------------------------------------------
     def _tailor(self, job: Job) -> TailoredCV:
@@ -193,6 +228,11 @@ class Hunt:
         for job, mid, attempts in self.pending.items():
             if attempts >= self.max_attempts:
                 log.warning("pending CV for %s gave up after %d attempts", job.uid, attempts)
+                self.pending.remove(job.uid)
+                self.pending.save()
+                continue
+            if not has_description(job):  # nothing to tailor against
+                log.info("pending CV for %s dropped: no description", job.uid)
                 self.pending.remove(job.uid)
                 self.pending.save()
                 continue
@@ -240,8 +280,13 @@ class Hunt:
         return new
 
     def enrich(self, jobs: list[Job], sources: list) -> list[Job]:
+        """Fill descriptions. Jobs we can't enrich now (cap reached / source throttled) are deferred
+        to the next run instead of being sent without a description, unless they waited too long."""
         by_name = {getattr(s, "name", ""): s for s in sources}
         blocked: set[str] = set()
+        if self.runs is not None:  # a source still in its 429 backoff: don't even try
+            blocked |= {n for n in by_name if self.runs.skip_reason(n, 0, self.now)}
+        used: dict[str, int] = {}
         out: list[Job] = []
         for job in jobs:
             if not is_relevant(job):  # title alone rules it out: don't spend a request on it
@@ -249,16 +294,33 @@ class Hunt:
                 continue
             name = job.source.split(":")[0]
             src = by_name.get(name)
-            if src is not None and hasattr(src, "enrich") and name not in blocked:
-                try:
-                    job = src.enrich(self.client, job) or job
-                except SourceBlocked as e:
-                    log.warning("enrich %s blocked (%s); keeping remaining jobs as they are", name, e)
-                    blocked.add(name)
-                    self.enrich_blocked.add(name)
-                except Exception:  # noqa: BLE001
-                    log.exception("enrich %s failed for %s", name, job.uid)
+            was_deferred = job.uid in self.defer_attempts
+            if has_description(job) or (src is None and not was_deferred) \
+                    or (src is not None and not hasattr(src, "enrich")):
+                out.append(job)
+                continue
+            cap = self._enrich_cap(name)
+            # a deferred job whose source isn't running this time waits like a blocked one
+            if src is None or name in blocked or (cap is not None and used.get(name, 0) >= cap):
+                if self._give_up_waiting(job):
+                    log.info("enrich %s: giving up waiting for %s, sending title-only", name, job.uid)
+                    out.append(job)
+                else:
+                    self.deferred.add(job, self.defer_attempts.get(job.uid, 0) + 1, now=self.now)
+                continue
+            used[name] = used.get(name, 0) + 1
+            try:
+                job = src.enrich(self.client, job) or job
+            except SourceBlocked as e:
+                log.warning("enrich %s blocked (%s); deferring the rest", name, e)
+                blocked.add(name)
+                self.enrich_blocked.add(name)
+                self.deferred.add(job, self.defer_attempts.get(job.uid, 0) + 1, now=self.now)
+                continue
+            except Exception:  # noqa: BLE001
+                log.exception("enrich %s failed for %s", name, job.uid)
             out.append(job)
+        self.deferred.save()
         return out
 
     def filter(self, jobs: list[Job]) -> list[Job]:
@@ -275,7 +337,9 @@ class Hunt:
     def deliver(self, job: Job) -> bool:
         """Tailor (maybe), compose, send, record. Returns True if the CV went pending."""
         cv, pending = None, False
-        if job.wants_cv:
+        if job.wants_cv and not has_description(job):
+            log.info("no description for %s: sending without CV", job.uid)
+        elif job.wants_cv:
             if self.cvs_left <= 0:
                 pending = True
             else:
@@ -326,7 +390,8 @@ def run_hunt(settings: dict, *, root: Path, llm: LLM, tailor: Tailor, sources: l
         runs.load()
         jobs, summary["sources"] = fetch_all(sources, client, runs=runs, settings=settings, now=now)
         runs.save()
-        new = hunt.select_new(jobs)
+        hunt.runs = runs
+        new = hunt.select_new(jobs + hunt.take_deferred())
         if limit is not None:
             new = new[:limit]
         summary["new"] = len(new)

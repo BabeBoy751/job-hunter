@@ -59,6 +59,8 @@ class LinkedInSource:
         self.geo_id: str = str(li.get("geo_id", ""))
         self._sleep = sleep
         self._enriched = 0
+        lo, hi = li.get("enrich_delay_seconds", [4, 6])
+        self.delay = (float(lo), float(hi))
 
     def _query(self) -> str:
         return " OR ".join(f'"{k}"' for k in self.keywords)
@@ -95,7 +97,7 @@ class LinkedInSource:
 
     def enrich(self, client: httpx.Client, job: Job) -> Job:
         if self._enriched:
-            self._sleep(random.uniform(1.0, 2.0))
+            self._sleep(random.uniform(*self.delay))
         self._enriched += 1
         resp = client.get(f"{JOB_URL}{job.source_id}")
         _check(resp)
