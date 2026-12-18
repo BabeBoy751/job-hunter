@@ -1,0 +1,10 @@
+# personal plaintext files: NEVER commit (encrypted copies live in secrets/*.enc)
+private/
+*.docx
+*.pdf
+.env
+out/
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/

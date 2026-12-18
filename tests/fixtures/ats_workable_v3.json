@@ -1,0 +1,4 @@
+{"total":2,"results":[
+ {"id":111,"shortcode":"F00D01","title":"Flutter Developer","remote":false,"location":{"country":"Egypt","countryCode":"EG","city":"Alexandria","region":"Alexandria"},"published":"2026-12-18T08:00:00.000Z","type":"full","workplace":"on_site"},
+ {"id":112,"shortcode":"F00D02","title":"Backend Engineer","remote":true,"location":{"country":"Egypt","countryCode":"EG","city":"","region":""},"published":"2026-12-01T08:00:00.000Z","type":"full","workplace":"remote"}
+]}

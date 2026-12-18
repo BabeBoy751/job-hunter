@@ -1,0 +1,64 @@
+{
+ "title": "Workable",
+ "totalSize": 2,
+ "jobs": [
+  {
+   "department": "Service Delivery",
+   "id": "f9e0845f-04cd-48e4-a995-67559ea57814",
+   "title": "Senior Mobile Developer",
+   "state": "published",
+   "description": "<p>BlueCloud Technologies is looking for a talented and experienced Senior Mobile Developer to join our growing delivery team. In this role, you will lead the development of high-quality cross-platform mobile applications for enterprise clients across Saudi Arabia and the wider region. You will work",
+   "socialSharingDescription": "BlueCloud Technologies is looking for a talented and experienced Senior Mobile Developer to join our growing delivery team. In this role, you will lead the development of high-quality cross-platform mobile applications for enterprise clients across Sau...",
+   "employmentType": "Full-time",
+   "benefitsSection": "",
+   "requirementsSection": "<p>• 3-5 years of professional mobile development experience</p><p>• Strong hands-on proficiency in React Native and Flutter</p><p>• Solid understanding of mobile UI/UX principles and platform-specific guidelines (iOS &amp; Android)</p><p>• Experience integrating RESTful APIs and GraphQL endpoints",
+   "url": "https://jobs.workable.com/view/wRDbp6BQBYWoC4bhr1CRKS/senior-mobile-developer-in-cairo-at-bluecloud-technologies",
+   "language": "en",
+   "locations": [
+    "Cairo, Cairo Governorate, Egypt"
+   ],
+   "location": {
+    "city": "Cairo",
+    "subregion": "Cairo Governorate",
+    "countryName": "Egypt"
+   },
+   "created": "2026-07-09T09:35:54.437Z",
+   "updated": "2026-07-09T09:35:54.437Z",
+   "company": {
+    "id": "e49e91ee-4720-4af2-a42e-b69cd66e4796",
+    "title": "BlueCloud Technologies"
+   },
+   "isFeatured": false,
+   "workplace": "on_site"
+  },
+  {
+   "department": "Service Delivery",
+   "id": "d4790707-3951-4b95-b9a0-27622924fda3",
+   "title": "Lead Mobile Developer",
+   "state": "published",
+   "description": "<p>BlueCloud Technologies is seeking a seasoned Lead Mobile Developer to head our cross-platform mobile practice. This is a dual technical and leadership role — you will define the mobile development standards and architecture while managing a team of developers and interfacing directly with clients",
+   "socialSharingDescription": "BlueCloud Technologies is seeking a seasoned Lead Mobile Developer to head our cross-platform mobile practice. This is a dual technical and leadership role — you will define the mobile development standards and architecture while managing a team of dev...",
+   "employmentType": "Full-time",
+   "benefitsSection": "",
+   "requirementsSection": "<p>• 7+ years of professional mobile development experience, with at least 2–3 years in a lead or principal role</p><p>• Expert-level proficiency in React Native and/or Flutter</p><p>• Proven track record leading mobile development teams and delivering enterprise-grade applications</p><p>• Deep know",
+   "url": "https://jobs.workable.com/view/seKpSgzM7MaMvztH3UKJhB/lead-mobile-developer-in-cairo-at-bluecloud-technologies",
+   "language": "en",
+   "locations": [
+    "Cairo, Cairo Governorate, Egypt"
+   ],
+   "location": {
+    "city": "Cairo",
+    "subregion": "Cairo Governorate",
+    "countryName": "Egypt"
+   },
+   "created": "2026-07-09T09:51:41.493Z",
+   "updated": "2026-07-09T09:51:41.493Z",
+   "company": {
+    "id": "e49e91ee-4720-4af2-a42e-b69cd66e4796",
+    "title": "BlueCloud Technologies"
+   },
+   "isFeatured": false,
+   "workplace": "on_site"
+  }
+ ]
+}

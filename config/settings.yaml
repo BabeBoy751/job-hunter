@@ -1,0 +1,40 @@
+# Non-secret settings. Personal data (name/email/phone) lives in secrets/profile.yaml.enc.
+timezone: Africa/Cairo
+active_hours: {start: 8, end: 24}       # outside this window main exits immediately
+max_age_hours: 24
+
+search:
+  # one combined query per board (LinkedIn supports OR)
+  keywords:
+    - flutter
+    - mobile developer
+    - software engineer
+    - software developer
+  blocked_backoff_minutes: 60            # a 429/blocked source is skipped this long
+  linkedin:
+    enabled: true
+    interval_minutes: 0                  # 0 = every run
+    location: Egypt
+    geo_id: "106155005"                  # Egypt
+  workable:
+    enabled: true
+    interval_minutes: 0
+  ats:                                   # company ATS JSON APIs (uses careers.companies_files)
+    interval_minutes: 180
+  careers:
+    enabled: true                        # turns off both ATS APIs and careers HTML pages
+    interval_minutes: 180                # careers HTML pages (+ LLM extraction)
+    companies_files: [config/companies_alexandria.yaml, config/companies_cairo.yaml]
+  linkedin_posts:
+    enabled: false                       # experiment, see docs/SETUP.md
+
+filters:
+  cities: [Cairo, Giza, Alexandria]
+  remote_egypt: true                     # remote only if Egyptian company or job accepts Egypt
+
+tailoring:
+  max_cvs_per_run: 8                     # protects the free LLM quota; rest go to state/pending.json
+  pending_max_attempts: 5
+
+mail:
+  subject_prefix: "[JobHunter]"

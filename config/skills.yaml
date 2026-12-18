@@ -1,0 +1,108 @@
+# Skill vocabulary used by filters (gap detection), ATS score, tailoring validator and weekly report.
+# canonical name -> aliases (case-insensitive, matched on word boundaries).
+# `have: true` = the candidate genuinely has it (from the real CVs). `working: true` = working knowledge only.
+# The tailoring validator may only ADD skills with have: true. Edit `have` only for real skills.
+skills:
+  # --- languages ---
+  Dart: {have: true, aliases: [dart]}
+  Kotlin: {have: true, aliases: [kotlin]}
+  Java: {aliases: [java]}
+  Swift: {aliases: [swift]}
+  Objective-C: {aliases: [objective-c, objective c, objc]}
+  JavaScript: {aliases: [javascript, js]}
+  TypeScript: {aliases: [typescript, ts]}
+  Python: {aliases: [python]}
+  C#: {have: true, working: true, aliases: ["c#", csharp, c sharp]}
+  .NET: {have: true, working: true, aliases: [.net, dotnet, asp.net, asp.net core, .net core]}
+  C++: {aliases: ["c++", cpp]}
+  Go: {match_name: false, aliases: [golang]}
+  PHP: {aliases: [php, laravel]}
+  SQL: {aliases: [sql]}
+  # --- mobile ---
+  Flutter: {have: true, aliases: [flutter]}
+  Android: {have: true, aliases: [android, android development]}
+  iOS: {have: true, aliases: [ios]}
+  Cross-Platform: {have: true, aliases: [cross-platform, cross platform, multiplatform]}
+  React Native: {aliases: [react native, react-native]}
+  Jetpack Compose: {aliases: [jetpack compose, compose ui]}
+  SwiftUI: {aliases: [swiftui]}
+  BLoC: {have: true, aliases: [bloc, cubit, flutter_bloc]}
+  Provider: {match_name: false, aliases: [provider package, provider state management]}
+  Riverpod: {aliases: [riverpod]}
+  GetX: {aliases: [getx]}
+  Redux: {aliases: [redux]}
+  MobX: {aliases: [mobx]}
+  State Management: {have: true, aliases: [state management]}
+  Responsive UI: {have: true, aliases: [responsive ui, responsive design, adaptive ui]}
+  Animations: {aliases: [animations, animation, rive, lottie]}
+  Localization: {aliases: [localization, localisation, i18n, l10n]}
+  Payment Integration: {have: true, aliases: [payment integration, payment gateway, payments, paymob, stripe]}
+  In-App Purchases: {have: true, aliases: [in-app purchases, in-app purchase, iap]}
+  AdMob: {have: true, aliases: [admob]}
+  Push Notifications: {have: true, aliases: [push notifications, fcm, firebase cloud messaging]}
+  Google Maps: {aliases: [google maps, maps sdk, geolocation]}
+  ML Kit: {have: true, aliases: [ml kit, mlkit, google ml kit]}
+  App Store Publishing: {have: true, aliases: [app store, google play, play store, store release, app publishing]}
+  Platform Channels: {have: true, aliases: [platform channels, method channel, native plugin, native modules]}
+  # --- architecture ---
+  Clean Architecture: {have: true, aliases: [clean architecture]}
+  MVVM: {have: true, aliases: [mvvm]}
+  MVC: {have: true, aliases: [mvc]}
+  MVP: {have: true, aliases: [mvp]}
+  Design Patterns: {have: true, aliases: [design patterns]}
+  OOP: {have: true, aliases: [oop, object-oriented, object oriented]}
+  SOLID: {aliases: [solid, solid principles]}
+  Clean Code: {have: true, aliases: [clean code]}
+  Dependency Injection: {aliases: [dependency injection, get_it, getit, injectable]}
+  Microservices: {aliases: [microservices, micro-services]}
+  System Design: {aliases: [system design]}
+  # --- backend & data ---
+  Firebase: {have: true, aliases: [firebase, firestore, firebase auth, cloud firestore]}
+  Supabase: {have: true, aliases: [supabase]}
+  REST APIs: {have: true, aliases: [restful, rest api, rest apis, restful apis, api integration]}
+  GraphQL: {aliases: [graphql]}
+  WebSockets: {have: true, aliases: [websocket, websockets, socket.io, pusher]}
+  Dio: {aliases: [dio]}
+  Hive: {have: true, aliases: [hive]}
+  Shared Preferences: {have: true, aliases: [shared preferences, shared_preferences]}
+  SQLite: {aliases: [sqlite, sqflite, drift, floor]}
+  PostgreSQL: {aliases: [postgresql, postgres]}
+  MySQL: {aliases: [mysql]}
+  MongoDB: {aliases: [mongodb, mongo]}
+  Redis: {aliases: [redis]}
+  Node.js: {aliases: [node.js, nodejs, express.js]}
+  Spring: {aliases: [spring, spring boot]}
+  RAG: {have: true, working: true, aliases: [rag, retrieval augmented generation]}
+  LLM Integration: {have: true, working: true, aliases: [llm, llms, openai api, gpt, generative ai, genai]}
+  Machine Learning: {aliases: [machine learning, tensorflow, tflite, pytorch]}
+  Encryption: {have: true, aliases: [encryption, aes]}
+  # --- web ---
+  React: {aliases: [react, react.js, reactjs]}
+  Angular: {aliases: [angular]}
+  Vue: {aliases: [vue, vue.js, vuejs]}
+  Next.js: {aliases: [next.js, nextjs]}
+  HTML/CSS: {aliases: [html, css, html5, css3]}
+  # --- devops & tools ---
+  Git: {have: true, aliases: [git, version control]}
+  GitHub: {have: true, aliases: [github]}
+  GitLab: {aliases: [gitlab]}
+  CI/CD: {aliases: [ci/cd, ci cd, continuous integration, codemagic, fastlane, github actions, bitrise]}
+  Docker: {aliases: [docker]}
+  Kubernetes: {aliases: [kubernetes, k8s]}
+  AWS: {aliases: [aws, amazon web services]}
+  Azure: {aliases: [azure]}
+  GCP: {aliases: [gcp, google cloud]}
+  Linux: {aliases: [linux]}
+  # --- testing & process ---
+  Unit Testing: {aliases: [unit testing, unit tests, unit test]}
+  Widget Testing: {aliases: [widget testing, widget tests, golden tests]}
+  Integration Testing: {aliases: [integration testing, integration tests, e2e]}
+  TDD: {aliases: [tdd, test-driven]}
+  Agile: {have: true, aliases: [agile, scrum, sprints, kanban]}
+  Jira: {aliases: [jira]}
+  Code Review: {have: true, aliases: [code review, code reviews]}
+  Data Structures: {have: true, aliases: [data structures]}
+  Algorithms: {have: true, aliases: [algorithms, problem solving]}
+  Error Handling: {have: true, aliases: [error handling]}
+  Figma: {aliases: [figma]}
+  Performance Optimization: {aliases: [performance optimization, performance tuning, app performance]}
