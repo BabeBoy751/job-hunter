@@ -165,6 +165,9 @@ class Hunt:
     cvs_left: int = 0
     runs: SourceRuns | None = None
     defer_attempts: dict = field(default_factory=dict)
+    cv_made: int = 0
+    cv_llm_failed: int = 0
+    cv_other_failed: int = 0
 
     def __post_init__(self) -> None:
         self.state_dir = self.root / "state"
@@ -243,14 +246,17 @@ class Hunt:
                 cv = self._tailor(job)
             except LLMUnavailable as e:
                 log.warning("pending CV for %s: LLM unavailable (%s)", job.uid, e)
+                self.cv_llm_failed += 1
                 self.pending.bump(job.uid)
                 self.pending.save()
                 continue
             except Exception:  # noqa: BLE001
                 log.exception("pending CV for %s failed", job.uid)
+                self.cv_other_failed += 1
                 self.pending.bump(job.uid)
                 self.pending.save()
                 continue
+            self.cv_made += 1
             subject = build_subject(job, cv_pending=True, prefix=self.prefix)
             msg = compose_cv_followup(job, cv, original_message_id=mid, original_subject=subject,
                                       from_addr=self.from_addr, to_addr=self.to_addr)
@@ -346,11 +352,14 @@ class Hunt:
                 self.cvs_left -= 1
                 try:
                     cv = self._tailor(job)
+                    self.cv_made += 1
                 except LLMUnavailable as e:
                     log.warning("CV for %s pending: %s", job.uid, e)
+                    self.cv_llm_failed += 1
                     pending = True
                 except Exception:  # noqa: BLE001
                     log.exception("tailoring failed for %s; sending without CV", job.uid)
+                    self.cv_other_failed += 1
         company = match_company(job, self.companies)
         msg = compose_job_email(job, cv, company, cv_pending=pending, from_addr=self.from_addr,
                                 to_addr=self.to_addr, prefix=self.prefix)
@@ -374,7 +383,8 @@ def run_hunt(settings: dict, *, root: Path, llm: LLM, tailor: Tailor, sources: l
     hunt = Hunt(settings, root, llm, tailor, send=send, now=now, companies=companies)
     summary: dict = {"time": (now or config.cairo_now()).isoformat(timespec="seconds"),
                      "sources": {}, "new": 0, "kept": 0, "sent": 0, "pending": 0,
-                     "followups": 0, "errors": []}
+                     "followups": 0, "errors": [], "cv_made": 0, "cv_llm_failed": 0,
+                     "cv_other_failed": 0, "deferred": 0, "failed_companies": []}
     own_client = client is None
     client = client or _make_client()
     hunt.client = client
@@ -390,6 +400,7 @@ def run_hunt(settings: dict, *, root: Path, llm: LLM, tailor: Tailor, sources: l
         runs.load()
         jobs, summary["sources"] = fetch_all(sources, client, runs=runs, settings=settings, now=now)
         runs.save()
+        summary["failed_companies"] = sorted({c for s in sources for c in getattr(s, "failed", [])})
         hunt.runs = runs
         new = hunt.select_new(jobs + hunt.take_deferred())
         if limit is not None:
@@ -415,10 +426,23 @@ def run_hunt(settings: dict, *, root: Path, llm: LLM, tailor: Tailor, sources: l
     finally:
         hunt.save()
         summary["pending_queue"] = len(hunt.pending.records)
+        summary["cv_made"], summary["cv_llm_failed"] = hunt.cv_made, hunt.cv_llm_failed
+        summary["cv_other_failed"] = hunt.cv_other_failed
+        summary["deferred"] = len(hunt.deferred.records)
         append_run(hunt.state_dir / "runs.json", summary)
         if own_client:
             client.close()
+    _check_alerts(hunt, send, now)
     return summary
+
+
+def _check_alerts(hunt: Hunt, send: Send, now: datetime | None) -> None:
+    """Instant alerts (LinkedIn down, LLM down, ...). Must never crash or fail the run."""
+    try:
+        from jobhunter.report.alerts import run_alerts
+        run_alerts(hunt.state_dir, send, hunt.from_addr, hunt.to_addr, now or datetime.now(timezone.utc))
+    except Exception:  # noqa: BLE001
+        log.exception("alert check failed")
 
 
 def _make_client() -> httpx.Client:

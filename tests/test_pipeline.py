@@ -170,7 +170,7 @@ def test_pending_attempts_are_bumped_then_dropped(env):
     assert state(root, "pending.json")[0]["attempts"] == 2
     run(env, [], llm=FakeLLM())
     assert state(root, "pending.json") == []
-    assert len(emls(root)) == 1  # gave up: no followup
+    assert len([m for m in emls(root) if "ALERT" not in str(m["Subject"])]) == 1  # gave up: no followup
 
 
 def test_blocked_source_does_not_stop_others(env):

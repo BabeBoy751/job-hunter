@@ -64,6 +64,7 @@ class CareersHtmlSource:
         self.companies = [c for c in companies if c.get("ats") == "html" and c.get("careers_url")]
         self.llm = llm
         self.snapshot_dir = Path(snapshot_dir)
+        self.failed: list[str] = []
 
     # -- snapshots --------------------------------------------------------
     def _load(self, slug: str) -> dict | None:
@@ -82,11 +83,13 @@ class CareersHtmlSource:
     # -- main -------------------------------------------------------------
     def fetch(self, client: httpx.Client) -> list[Job]:
         out: list[Job] = []
+        self.failed = []
         for c in self.companies:
             try:
                 out.extend(self._one(c, client))
             except Exception as e:  # noqa: BLE001 - one company must never kill the run
                 log.warning("careers %s: %s", c.get("name"), e)
+                self.failed.append(str(c.get("name")))
         return out
 
     def _one(self, c: dict, client: httpx.Client) -> list[Job]:
@@ -104,12 +107,15 @@ class CareersHtmlSource:
             r = client.get(url)
         except httpx.HTTPError as e:
             log.warning("careers %s: network error %s", name, e)
+            self.failed.append(name)
             return []
         if r.status_code in (403, 429, 503):
             log.warning("careers %s: blocked/unavailable (%s), skipped", name, r.status_code)
+            self.failed.append(name)
             return []
         if r.status_code >= 400:
             log.warning("careers %s: HTTP %s, skipped", name, r.status_code)
+            self.failed.append(name)
             return []
         text, links = extract_page(r.text, str(r.url))
         if len(text) < MIN_TEXT:

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import sys
 import tempfile
@@ -11,6 +12,7 @@ from jobhunter import config
 from jobhunter.mail import sender
 from jobhunter.mail.composer import compose_report
 from jobhunter.pipeline import build_sources, fetch_all, format_summary, run_hunt
+from jobhunter.report.health import build_health
 from jobhunter.report.weekly import build_weekly
 
 log = logging.getLogger("jobhunter")
@@ -29,8 +31,20 @@ def cmd_run(args, settings: dict, root: Path) -> int:
     return 1 if summary["errors"] else 0
 
 
+def _with_health(html: str, text: str, root: Path) -> tuple[str, str]:
+    """Append the health section; a broken runs.json must not block the weekly report."""
+    try:
+        runs = json.loads((root / "state" / "runs.json").read_text(encoding="utf-8"))
+        h_html, h_text = build_health(runs if isinstance(runs, list) else [], config.cairo_now())
+    except Exception:  # noqa: BLE001
+        log.exception("health section failed")
+        return html, text
+    return html + h_html, text + "\n\n" + h_text
+
+
 def cmd_weekly(args, settings: dict, root: Path) -> int:
     subject, html, text = build_weekly(root / "state" / "weekly_stats.json")
+    html, text = _with_health(html, text, root)
     from_addr, to_addr = sender.addresses()
     mid = sender.send(compose_report(subject, html, text, from_addr=from_addr, to_addr=to_addr))
     print(f"weekly report sent: {subject} {mid}")

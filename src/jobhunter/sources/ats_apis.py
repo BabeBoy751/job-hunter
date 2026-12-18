@@ -136,6 +136,7 @@ class ATSSource:
         self._sleep = sleep
         self._now = now
         self.blocked_ats: set[str] = set()
+        self.failed: list[str] = []
 
     @property
     def blocked(self) -> bool:
@@ -147,6 +148,7 @@ class ATSSource:
         jobs: list[Job] = []
         first = True
         self.blocked_ats = set()
+        self.failed = []
         for co in self.companies:
             ats = (co.get("ats") or "").lower()
             slug = co.get("ats_slug")
@@ -163,6 +165,7 @@ class ATSSource:
                 jobs += self._fetch_company(client, co, ats, slug, now)
             except Exception as e:  # one company must never break the others
                 log.warning("ats: %s (%s) failed: %s", co.get("name"), ats, e)
+                self.failed.append(str(co.get("name")))
         return jobs
 
     def _fetch_company(self, client, co, ats, slug, now) -> list[Job]:
