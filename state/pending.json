@@ -1,0 +1,46 @@
+[
+ {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4503982154",
+   "url": "https://eg.linkedin.com/jobs/view/senior-odoo-developer-at-tradeling-group-4503982154",
+   "title": "Senior Odoo Developer",
+   "company": "Tradeling Group",
+   "location": "Egypt",
+   "description": "",
+   "posted_at": "2026-12-18T00:00:00",
+   "remote": null,
+   "city": "Cairo",
+   "level": "Senior",
+   "track": "se",
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "message_id": "<179761980371.3089.7216037274534936409@jobhunter.local>",
+  "attempts": 0,
+  "added_at": "2026-12-18T18:50:04.510144+00:00"
+ },
+ {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4460620055",
+   "url": "https://eg.linkedin.com/jobs/view/ms-dynamics-365-crm-senior-technical-consultant-at-dxc-technology-4460620055",
+   "title": "MS DYNAMICS 365 CRM - Senior Technical Consultant",
+   "company": "DXC Technology",
+   "location": "Egypt",
+   "description": "",
+   "posted_at": "2026-12-18T00:00:00",
+   "remote": null,
+   "city": "Cairo",
+   "level": "Senior",
+   "track": "se",
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "message_id": "<179761980565.3089.1490753519973362273@jobhunter.local>",
+  "attempts": 0,
+  "added_at": "2026-12-18T18:50:06.635780+00:00"
+ }
+]
