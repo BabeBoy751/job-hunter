@@ -4,7 +4,7 @@ active_hours: {start: 8, end: 24}       # outside this window main exits immedia
 max_age_hours: 24
 
 search:
-  # one combined query per board (LinkedIn supports OR)
+  # keywords for Workable search; LinkedIn uses search.linkedin.query_groups
   keywords:
     - flutter
     - mobile developer
@@ -16,13 +16,18 @@ search:
     interval_minutes: 0                  # 0 = every run
     location: Egypt
     geo_id: "106155005"                  # Egypt
+    query_groups:                        # one search per group (page 1 each); 2 requests per run
+      - [flutter, mobile developer, android developer, ios developer]
+      - [software engineer, software developer]
     enrich_max_per_run: 6                # job-detail requests per run; the rest wait for the next run
     enrich_delay_seconds: [4, 6]         # random pause between detail requests
   workable:
     enabled: true
     interval_minutes: 0
+    max_age_hours: 168                   # Workable Egypt is quiet: look back 7 days (dedup prevents resends)
   ats:                                   # company ATS JSON APIs (uses careers.companies_files)
     interval_minutes: 180
+    max_age_hours: 168                   # 7 days, same reason
   careers:
     enabled: true                        # turns off both ATS APIs and careers HTML pages
     interval_minutes: 180                # careers HTML pages (+ LLM extraction)

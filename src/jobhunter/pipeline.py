@@ -61,7 +61,8 @@ def build_sources(settings: dict, llm: LLM, state_dir: Path, *, include_careers_
         out.append(WorkableSearchSource(settings))
     if (search.get("careers") or {}).get("enabled", True):
         companies = config.load_companies(settings)
-        out.append(ATSSource(companies, max_age_hours=int(settings.get("max_age_hours", 24))))
+        ats_age = ((settings.get("search", {}) or {}).get("ats", {}) or {}).get("max_age_hours")
+        out.append(ATSSource(companies, max_age_hours=int(ats_age or settings.get("max_age_hours", 24))))
         if include_careers_html:
             out.append(CareersHtmlSource(companies, llm, state_dir / "careers"))
     return out

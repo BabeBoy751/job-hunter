@@ -83,6 +83,33 @@ def test_parse_breezy():
     assert j.location == "Cairo, EG" and j.description == "Kotlin"
 
 
+def test_parse_ashby():
+    jobs = [j for j in ats_apis.parse_ashby(fx("ats_ashby.json"), "Acme") if j]
+    assert len(jobs) == 1  # unlisted job skipped
+    j = jobs[0]
+    assert j.source == "ats:ashby" and j.title == "Flutter Engineer" and j.description == "Build apps"
+    assert j.location == "Cairo Office; Remote" and j.remote is True and j.posted_at.day == 18
+    assert j.url == "https://jobs.ashbyhq.com/acme/a1"
+
+
+def test_parse_smartrecruiters():
+    j = ats_apis.parse_smartrecruiters(fx("ats_smartrecruiters.json"), "Acme")[0]
+    assert j.source == "ats:smartrecruiters" and j.source_id == "7439"
+    assert j.location == "Maadi, Cairo, Egypt" and j.posted_at.hour == 9
+    assert j.url == "https://jobs.smartrecruiters.com/Acme/7439"
+
+
+@respx.mock
+def test_ats_source_ashby_and_smartrecruiters():
+    respx.get("https://api.ashbyhq.com/posting-api/job-board/acme").respond(json=fx("ats_ashby.json"))
+    respx.get("https://api.smartrecruiters.com/v1/companies/Acme/postings").respond(
+        json=fx("ats_smartrecruiters.json"))
+    now = datetime(2026, 12, 18, 12, tzinfo=timezone.utc)
+    jobs = ATSSource([co("A", "ashby", "acme"), co("S", "smartrecruiters", "Acme")],
+                     now=now, sleep=lambda s: None).fetch(httpx.Client())
+    assert sorted(j.source for j in jobs) == ["ats:ashby", "ats:smartrecruiters"]
+
+
 # ---------------- ATSSource ----------------
 @respx.mock
 def test_ats_24h_filter_keeps_undated():
@@ -164,3 +191,15 @@ def test_validate_companies_reports_and_stops_on_429():
     assert rows[1]["status"] == 429 and rows[2]["status"].startswith("skipped") and not never.called
     assert rows[3]["status"] == 404 and len(rows) == 4 and len(lines) == 4
     assert sleeps == [0.5, 0.5]
+
+
+@respx.mock
+def test_workable_search_uses_its_own_window():
+    data = fx("workable_search.json")
+    data["jobs"][0]["created"] = "2026-12-18T09:00:00.000Z"
+    data["jobs"][1]["created"] = "2026-12-14T09:00:00.000Z"  # 4 days old: inside a 7-day window
+    respx.get("https://jobs.workable.com/api/v1/jobs").respond(json=data)
+    settings = {"max_age_hours": 24, "search": {"keywords": ["flutter"], "linkedin": {"location": "Egypt"},
+                                                "workable": {"max_age_hours": 168}}}
+    jobs = WorkableSearchSource(settings, now=NOW).fetch(httpx.Client())
+    assert len(jobs) == 2

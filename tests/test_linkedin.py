@@ -68,3 +68,35 @@ def test_enrich_blocked():
     from jobhunter.models import Job
     with httpx.Client() as c, pytest.raises(SourceBlocked):
         s.enrich(c, Job("linkedin", "1234567", "u", "t", "c", "l"))
+
+
+GROUPS = {"search": {"keywords": ["x"], "linkedin": {
+    "location": "Egypt", "geo_id": "1", "query_groups": [["flutter", "mobile developer"], ["software engineer"]]}}}
+
+
+@respx.mock
+def test_one_search_per_query_group_merged():
+    html = (FX / "linkedin_search.html").read_text("utf8")
+    route = respx.get(SEARCH_URL).mock(return_value=httpx.Response(200, text=html))
+    with httpx.Client() as c:
+        jobs = LinkedInSource(GROUPS, sleep=lambda s: None).fetch(c)
+    qs = [call.request.url.params["keywords"] for call in route.calls]
+    assert qs == ['"flutter" OR "mobile developer"', '"software engineer"']
+    assert len(jobs) == 2  # same cards from both searches are merged by job id
+
+
+@respx.mock
+def test_second_group_blocked_keeps_first_results():
+    html = (FX / "linkedin_search.html").read_text("utf8")
+    respx.get(SEARCH_URL).mock(side_effect=[httpx.Response(200, text=html), httpx.Response(429)])
+    s = LinkedInSource(GROUPS, sleep=lambda s: None)
+    with httpx.Client() as c:
+        jobs = s.fetch(c)
+    assert len(jobs) == 2 and s.blocked is True
+
+
+@respx.mock
+def test_first_group_blocked_raises():
+    respx.get(SEARCH_URL).mock(return_value=httpx.Response(429))
+    with httpx.Client() as c, pytest.raises(SourceBlocked):
+        LinkedInSource(GROUPS, sleep=lambda s: None).fetch(c)

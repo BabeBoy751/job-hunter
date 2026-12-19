@@ -1,182 +1,191 @@
-# JobHunter v2 - Cairo/Giza companies (generated 2026-12-18)
 companies:
 - name: Instabug (Luciq)
   city: Cairo
   website: https://instabug.com
-  careers_url: https://apply.workable.com/instabug/
-  ats: workable
+  careers_url: https://instabug.bamboohr.com/careers
+  ats: bamboohr
   ats_slug: instabug
   industry: SaaS / Mobile
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed;
-    strong mobile/Flutter-adjacent
+  notes: 'verified 2026-12-19: bamboohr, 3 jobs; moved from empty Workable'
 - name: Paymob
   city: Cairo
   website: https://paymob.com
   careers_url: https://apply.workable.com/paymob/
-  ats: workable
-  ats_slug: paymob
+  ats: linkedin_only
+  ats_slug: null
   industry: Fintech
   size: 500-1000
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Fawry
   city: Giza
   website: https://fawry.com
   careers_url: https://apply.workable.com/fawry/
-  ats: workable
-  ats_slug: fawry
+  ats: linkedin_only
+  ats_slug: null
   industry: Fintech
   size: 1000+
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: MNT-Halan
   city: Cairo
   website: https://halan.com
   careers_url: https://apply.workable.com/halan/
-  ats: workable
-  ats_slug: halan
+  ats: linkedin_only
+  ats_slug: null
   industry: Fintech
   size: 1000+
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Breadfast
   city: Cairo
   website: https://breadfast.com
   careers_url: https://apply.workable.com/breadfast/
-  ats: workable
-  ats_slug: breadfast
+  ats: linkedin_only
+  ats_slug: null
   industry: Q-commerce
   size: 1000+
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed;
-    Flutter/mobile team
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Thndr
   city: Cairo
   website: https://thndr.app
-  careers_url: https://apply.workable.com/thndr/
-  ats: workable
+  careers_url: https://jobs.ashbyhq.com/thndr
+  ats: ashby
   ats_slug: thndr
   industry: Fintech
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed;
-    mobile app
+  notes: 'verified 2026-12-19: ashby, 15 jobs (Cairo Office among them)'
 - name: valU
   city: Cairo
   website: https://valu.com.eg
   careers_url: https://apply.workable.com/valu/
-  ats: workable
-  ats_slug: valu
+  ats: linkedin_only
+  ats_slug: null
   industry: Fintech / BNPL
   size: 500-1000
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Swvl
   city: Cairo
   website: https://swvl.com
   careers_url: https://apply.workable.com/swvl/
-  ats: workable
-  ats_slug: swvl
+  ats: linkedin_only
+  ats_slug: null
   industry: Mobility
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Vezeeta
   city: Cairo
   website: https://vezeeta.com
   careers_url: https://apply.workable.com/vezeeta/
-  ats: workable
-  ats_slug: vezeeta
+  ats: linkedin_only
+  ats_slug: null
   industry: Healthtech
   size: 500-1000
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: elmenus
   city: Cairo
   website: https://elmenus.com
   careers_url: https://apply.workable.com/elmenus/
-  ats: workable
-  ats_slug: elmenus
+  ats: linkedin_only
+  ats_slug: null
   industry: Food delivery
   size: 100-200
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Rabbit
   city: Cairo
   website: https://rabbitmart.com
   careers_url: https://apply.workable.com/rabbit/
-  ats: workable
-  ats_slug: rabbit
+  ats: linkedin_only
+  ats_slug: null
   industry: Q-commerce
   size: 500-1000
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed;
-    slug may belong to another Rabbit
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: ITWorx
   city: Giza
   website: https://itworx.com
   careers_url: https://apply.workable.com/itworx/
-  ats: workable
-  ats_slug: itworx
+  ats: linkedin_only
+  ats_slug: null
   industry: Software house
   size: 1000+
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Milestone Technologies
   city: Cairo
   website: https://milestone.com.eg
   careers_url: https://apply.workable.com/milestone/
-  ats: workable
-  ats_slug: milestone
+  ats: linkedin_only
+  ats_slug: null
   industry: Software house
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed;
-    slug may belong to another Milestone
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Sumerge
   city: Cairo
   website: https://sumerge.com
   careers_url: https://apply.workable.com/sumerge/
-  ats: workable
-  ats_slug: sumerge
+  ats: linkedin_only
+  ats_slug: null
   industry: Software house
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Nawy
   city: Cairo
   website: https://nawy.com
   careers_url: https://apply.workable.com/nawy/
-  ats: workable
-  ats_slug: nawy
+  ats: linkedin_only
+  ats_slug: null
   industry: Proptech
   size: 500-1000
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: MaxAB
   city: Cairo
   website: https://maxab.io
   careers_url: https://apply.workable.com/maxab/
-  ats: workable
-  ats_slug: maxab
+  ats: linkedin_only
+  ats_slug: null
   industry: B2B e-commerce
   size: 500-1000
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Trella
   city: Cairo
   website: https://trella.app
   careers_url: https://apply.workable.com/trella/
-  ats: workable
-  ats_slug: trella
+  ats: linkedin_only
+  ats_slug: null
   industry: Logistics tech
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: D-Squares
   city: Cairo
   website: https://dsquares.com
-  careers_url: https://apply.workable.com/dsquares/
-  ats: workable
+  careers_url: https://dsquares.bamboohr.com/careers
+  ats: bamboohr
   ats_slug: dsquares
   industry: Loyalty tech
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: 'verified 2026-12-19: bamboohr, 1 job (Cairo)'
 - name: Ejada Systems
   city: Cairo
   website: https://ejada.com
   careers_url: https://apply.workable.com/ejada/
-  ats: workable
-  ats_slug: ejada
+  ats: linkedin_only
+  ats_slug: null
   industry: Software house
   size: 500-1000
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed;
-    Egypt presence unconfirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Cequens
   city: Cairo
   website: https://cequens.com
@@ -185,53 +194,55 @@ companies:
   ats_slug: cequens
   industry: CPaaS
   size: 50-200
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: 'verified 2026-12-19: workable widget, 10 jobs'
 - name: Kashier
   city: Cairo
   website: https://kashier.io
   careers_url: https://apply.workable.com/kashier/
-  ats: workable
-  ats_slug: kashier
+  ats: linkedin_only
+  ats_slug: null
   industry: Fintech
   size: 50-200
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: MoneyFellows
   city: Cairo
   website: https://moneyfellows.com
   careers_url: https://apply.workable.com/moneyfellows/
-  ats: workable
-  ats_slug: moneyfellows
+  ats: linkedin_only
+  ats_slug: null
   industry: Fintech
   size: 200-500
-  notes: Workable slug returned HTTP 200 (2026-12-18); job content not confirmed;
-    Flutter likely
+  notes: '2026-12-19: was workable; Workable board empty (0 jobs), no other public ATS found; covered
+    by LinkedIn search'
 - name: Khazna
   city: Cairo
   website: https://khazna.app
   careers_url: https://khazna.app/careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Fintech
   size: 200-500
-  notes: Careers page not API-verified; Flutter likely
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Bosta
   city: Cairo
   website: https://bosta.co
-  careers_url: https://bosta.co/careers
-  ats: html
-  ats_slug: null
+  careers_url: https://bosta.bamboohr.com/careers
+  ats: bamboohr
+  ats_slug: bosta
   industry: Logistics
   size: 500-1000
-  notes: Not API-verified
+  notes: 'verified 2026-12-19: bamboohr, 1 job (Cairo)'
 - name: Brimore
   city: Cairo
   website: https://brimore.com
-  careers_url: https://brimore.com/careers
-  ats: html
-  ats_slug: null
+  careers_url: https://jobs.smartrecruiters.com/Brimore
+  ats: smartrecruiters
+  ats_slug: Brimore
   industry: E-commerce
   size: 200-500
-  notes: Not verified
+  notes: 'verified 2026-12-19: smartrecruiters, 5 jobs (Maadi, Cairo); slug is case-sensitive'
 - name: Talabat Egypt
   city: Cairo
   website: https://talabat.com
@@ -272,29 +283,32 @@ companies:
   city: Giza
   website: https://gizasystems.com
   careers_url: https://gizasystems.com/careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Systems integrator
   size: 1000+
-  notes: Not verified
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Link Development
   city: Cairo
   website: https://link.net
   careers_url: https://link.net/careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: ISP / software
   size: 1000+
-  notes: Not verified
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Areeb Technology
   city: Cairo
   website: https://areeb.com
   careers_url: https://areeb.com/careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Telecom software
   size: 200-500
-  notes: Not verified
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Appgain
   city: Cairo
   website: https://appgain.io
@@ -344,11 +358,12 @@ companies:
   city: Giza
   website: https://vois.vodafone.com
   careers_url: https://vois.vodafone.com/careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Telecom services
   size: 1000+
-  notes: Smart Village / Maadi
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Vodafone Egypt
   city: Giza
   website: https://vodafone.com.eg
@@ -389,11 +404,12 @@ companies:
   city: Giza
   website: https://dell.com
   careers_url: https://jobs.dell.com
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Hardware / software
   size: 1000+
-  notes: Smart Village
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: IBM Egypt
   city: Giza
   website: https://ibm.com
@@ -416,38 +432,41 @@ companies:
   city: Cairo
   website: https://etisalat.eg
   careers_url: https://www.etisalat.eg/etisalat/careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Telecom
   size: 1000+
-  notes: ''
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Concentrix Egypt
   city: Giza
   website: https://concentrix.com
   careers_url: https://careers.concentrix.com
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: BPO / IT
   size: 1000+
-  notes: ''
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Amazon Egypt
   city: Cairo
   website: https://amazon.jobs
   careers_url: https://www.amazon.jobs/en/locations/cairo-egypt
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Big tech
   size: 1000+
-  notes: Cairo dev center
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Careem Egypt
   city: Cairo
   website: https://careem.com
-  careers_url: https://www.careem.com/en-ae/careers/
-  ats: html
-  ats_slug: null
+  careers_url: https://job-boards.greenhouse.io/careem
+  ats: greenhouse
+  ats_slug: careem
   industry: Super app
   size: 200-500
-  notes: Uncertain Egypt eng hiring
+  notes: 'verified 2026-12-19: greenhouse, 7 jobs (none in Egypt at the moment)'
 - name: Sylndr
   city: Cairo
   website: https://sylndr.com
@@ -506,20 +525,22 @@ companies:
   city: Cairo
   website: https://te.eg
   careers_url: https://te.eg/wps/portal/te/Personal/Careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Telecom
   size: 1000+
-  notes: ''
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Dubizzle Egypt (OLX)
   city: Giza
   website: https://dubizzle.com.eg
   careers_url: https://www.dubizzle.com.eg/careers
-  ats: html
+  ats: linkedin_only
   ats_slug: null
   industry: Classifieds
   size: 200-500
-  notes: Uncertain
+  notes: '2026-12-19: was html; careers page errors or is JS-only; no public ATS found; covered by LinkedIn
+    search'
 - name: Sprints
   city: Cairo
   website: https://sprints.ai

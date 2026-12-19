@@ -20,7 +20,8 @@ class WorkableSearchSource:
         s = settings.get("search", {})
         self.keywords: list[str] = s.get("keywords", [])
         self.location: str = s.get("linkedin", {}).get("location", "Egypt")
-        self.max_age = timedelta(hours=settings.get("max_age_hours", 24))
+        own = (settings.get("search", {}).get("workable", {}) or {}).get("max_age_hours")
+        self.max_age = timedelta(hours=own or settings.get("max_age_hours", 24))
         self._now = now
 
     def fetch(self, client: httpx.Client) -> list[Job]:

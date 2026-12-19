@@ -1,4 +1,4 @@
-"""LinkedIn public guest-jobs source. No login, no cookies, one request per fetch."""
+"""LinkedIn public guest-jobs source. No login, no cookies; one search request per query group."""
 from __future__ import annotations
 
 import random
@@ -55,6 +55,9 @@ class LinkedInSource:
         search = settings["search"]
         li = search.get("linkedin", {})
         self.keywords: list[str] = search["keywords"]
+        # each group is one search, so specific roles (Flutter) aren't crowded out of page 1
+        self.groups: list[list[str]] = li.get("query_groups") or [self.keywords]
+        self.blocked = False  # set when a later group is blocked after earlier groups succeeded
         self.location: str = li.get("location", "Egypt")
         self.geo_id: str = str(li.get("geo_id", ""))
         self._sleep = sleep
@@ -62,17 +65,30 @@ class LinkedInSource:
         lo, hi = li.get("enrich_delay_seconds", [4, 6])
         self.delay = (float(lo), float(hi))
 
-    def _query(self) -> str:
-        return " OR ".join(f'"{k}"' for k in self.keywords)
+    def _query(self, group: list[str] | None = None) -> str:
+        return " OR ".join(f'"{k}"' for k in (group or self.keywords))
 
     def fetch(self, client: httpx.Client) -> list[Job]:
-        params = {
-            "keywords": self._query(), "location": self.location, "geoId": self.geo_id,
-            "f_TPR": "r86400", "sortBy": "DD", "start": 0,
-        }
-        resp = client.get(SEARCH_URL, params=params)
-        _check(resp)
-        return self._parse_search(resp.text)
+        self.blocked = False
+        jobs: dict[str, Job] = {}
+        for i, group in enumerate(self.groups):
+            if i:
+                self._sleep(random.uniform(*self.delay))
+            params = {
+                "keywords": self._query(group), "location": self.location, "geoId": self.geo_id,
+                "f_TPR": "r86400", "sortBy": "DD", "start": 0,
+            }
+            try:
+                resp = client.get(SEARCH_URL, params=params)
+                _check(resp)
+            except SourceBlocked:
+                if not jobs:
+                    raise
+                self.blocked = True  # keep what the earlier groups found; pipeline starts the backoff
+                break
+            for job in self._parse_search(resp.text):
+                jobs.setdefault(job.source_id, job)
+        return list(jobs.values())
 
     def _parse_search(self, html: str) -> list[Job]:
         jobs: list[Job] = []

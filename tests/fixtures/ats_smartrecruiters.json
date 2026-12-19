@@ -1,0 +1,4 @@
+{"totalFound": 1, "content": [
+ {"id": "7439", "name": "Senior Software Engineer", "releasedDate": "2026-12-18T09:00:00.000Z",
+  "company": {"identifier": "Acme", "name": "Acme"},
+  "location": {"city": "Maadi", "country": "eg", "remote": false, "fullLocation": "Maadi, Cairo, Egypt"}}]}

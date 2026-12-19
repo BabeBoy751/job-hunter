@@ -107,6 +107,39 @@ def parse_breezy(d, c):
     return out
 
 
+def parse_ashby(d, c):
+    out = []
+    for j in d.get("jobs", []):
+        if j.get("isListed") is False:
+            continue
+        where = j.get("location") or ""
+        sec = [x.get("location") if isinstance(x, dict) else x for x in j.get("secondaryLocations") or []]
+        where = "; ".join(p for p in [where, *sec] if p)
+        job = _job("ashby", c, j.get("id"), j.get("jobUrl") or j.get("applyUrl"), j.get("title"), where,
+                   j.get("descriptionPlain") or j.get("descriptionHtml"), j.get("publishedAt"))
+        if job is not None and j.get("isRemote"):
+            job.remote = True
+        out.append(job)
+    return out
+
+
+def parse_smartrecruiters(d, c):
+    """List endpoint only (no description): title, location, release date and the public job URL."""
+    out = []
+    for j in d.get("content", []):
+        loc = j.get("location") or {}
+        where = loc.get("fullLocation") or ", ".join(p for p in (loc.get("city"), (loc.get("country") or "").upper()) if p)
+        if loc.get("remote"):
+            where = f"{where} (Remote)" if where else "Remote"
+        cid = (j.get("company") or {}).get("identifier")
+        url = f"https://jobs.smartrecruiters.com/{cid}/{j.get('id')}" if cid and j.get("id") else ""
+        job = _job("smartrecruiters", c, j.get("id"), url, j.get("name"), where, "", j.get("releasedDate"))
+        if job is not None and loc.get("remote"):
+            job.remote = True
+        out.append(job)
+    return out
+
+
 # ats -> (url template, parser). Add a new ATS by adding one line here.
 PARSERS: dict[str, tuple[str, Callable]] = {
     # widget API (has descriptions); 404 -> fall back to the v3 API apply.workable.com itself uses (POST)
@@ -116,6 +149,10 @@ PARSERS: dict[str, tuple[str, Callable]] = {
     "recruitee": ("https://{slug}.recruitee.com/api/offers/", parse_recruitee),
     "bamboohr": ("https://{slug}.bamboohr.com/careers/list", parse_bamboohr),
     "breezy": ("https://{slug}.breezy.hr/json", parse_breezy),
+    "ashby": ("https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=false", parse_ashby),
+    # SmartRecruiters company ids are case-sensitive (e.g. "Yassir", "Sanacommerce")
+    "smartrecruiters": ("https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100",
+                        parse_smartrecruiters),
 }
 # ats -> (url, JSON body) POSTed when the main endpoint returns 404.
 FALLBACKS: dict[str, tuple[str, dict]] = {
