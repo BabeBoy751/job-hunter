@@ -1,14 +1,18 @@
 {
- "checked": "2026-12-18T21:51:53+00:00",
- "hash": "bebcc1c5d900797758f49ee0f1ee5e004087ccba8840d52b6f43b1299cb257d2",
+ "checked": "2026-12-19T09:31:35+00:00",
+ "hash": "e89146dbd26543e69a38be0fbc353b8ecc0b43bb185aabd5995561ac70f03eaf",
  "jobs": [
+  "applications engineering staff engineer",
   "channel sales principal",
   "it reliability site associate",
   "master thesis internship a multi mode ring oscillator complementary temperature compensator circuit",
   "master thesis internship a physically unclonable function puf",
   "master thesis internship design and implementation of a self cascoded folded cascode amplifier for ldo applications",
   "master thesis internship lc vco gain calibration",
+  "r d engineering architect",
   "sr architect applications engineer",
-  "summer 2027 engineering simulation software internship"
+  "staff consulting engineer electronics reliability 20104",
+  "summer 2027 engineering simulation software internship",
+  "summer 2027 r d intern ai driven fpga"
  ]
 }
