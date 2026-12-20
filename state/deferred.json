@@ -1,1 +1,65 @@
-{}
+{
+ "linkedin:4502818660": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4502818660",
+   "url": "https://eg.linkedin.com/jobs/view/integration-consultant-omp-at-orion-digital-solutions-4502818660",
+   "title": "Integration Consultant (OMP)",
+   "company": "Orion Digital Solutions",
+   "location": "Heliopolis, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-20T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T15:01:08.036723+00:00"
+ },
+ "linkedin:4502822653": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4502822653",
+   "url": "https://eg.linkedin.com/jobs/view/ai-engineer-german-speaker-at-expleo-group-4502822653",
+   "title": "AI Engineer | German Speaker",
+   "company": "Expleo Group",
+   "location": "Egypt",
+   "description": "",
+   "posted_at": "2026-12-20T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T15:01:08.036614+00:00"
+ },
+ "linkedin:4504511602": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4504511602",
+   "url": "https://eg.linkedin.com/jobs/view/sap-cpi-consultant-at-dxc-technology-4504511602",
+   "title": "SAP CPI Consultant",
+   "company": "DXC Technology",
+   "location": "Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-20T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T15:01:08.036692+00:00"
+ }
+}
