@@ -1,46 +1,4 @@
 {
- "linkedin:4502818660": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4502818660",
-   "url": "https://eg.linkedin.com/jobs/view/integration-consultant-omp-at-orion-digital-solutions-4502818660",
-   "title": "Integration Consultant (OMP)",
-   "company": "Orion Digital Solutions",
-   "location": "Heliopolis, Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-20T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-20T17:00:51.413131+00:00"
- },
- "linkedin:4502822653": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4502822653",
-   "url": "https://eg.linkedin.com/jobs/view/ai-engineer-german-speaker-at-expleo-group-4502822653",
-   "title": "AI Engineer | German Speaker",
-   "company": "Expleo Group",
-   "location": "Egypt",
-   "description": "",
-   "posted_at": "2026-12-20T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-20T17:00:51.413173+00:00"
- },
  "linkedin:4502823797": {
   "job": {
    "source": "linkedin",
@@ -59,8 +17,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 2,
-  "first": "2026-12-20T17:00:51.413201+00:00"
+  "attempts": 3,
+  "first": "2026-12-20T17:30:48.552215+00:00"
  },
  "linkedin:4502840197": {
   "job": {
@@ -80,28 +38,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 2,
-  "first": "2026-12-20T17:00:51.413222+00:00"
- },
- "linkedin:4504511602": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4504511602",
-   "url": "https://eg.linkedin.com/jobs/view/sap-cpi-consultant-at-dxc-technology-4504511602",
-   "title": "SAP CPI Consultant",
-   "company": "DXC Technology",
-   "location": "Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-20T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-20T17:00:51.413243+00:00"
+  "attempts": 3,
+  "first": "2026-12-20T17:30:48.552258+00:00"
  }
 }
