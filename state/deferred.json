@@ -17,8 +17,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-20T17:30:48.552215+00:00"
+  "attempts": 4,
+  "first": "2026-12-20T18:01:11.001080+00:00"
  },
  "linkedin:4502840197": {
   "job": {
@@ -38,7 +38,49 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-20T17:30:48.552258+00:00"
+  "attempts": 4,
+  "first": "2026-12-20T18:01:11.001055+00:00"
+ },
+ "linkedin:4503616535": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4503616535",
+   "url": "https://eg.linkedin.com/jobs/view/full-stack-developer-at-nexus-analytica-4503616535",
+   "title": "Full-Stack Developer",
+   "company": "Nexus Analytica",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-20T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T18:01:11.001024+00:00"
+ },
+ "linkedin:4504510945": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4504510945",
+   "url": "https://eg.linkedin.com/jobs/view/sr-react-native-developer-hybrid-at-fixed-solutions-4504510945",
+   "title": "Sr. React Native Developer-(Hybrid).",
+   "company": "Fixed Solutions",
+   "location": "Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-20T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T18:01:11.000956+00:00"
  }
 }
