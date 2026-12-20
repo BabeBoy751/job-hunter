@@ -17,8 +17,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-20T16:00:40.467074+00:00"
+  "attempts": 5,
+  "first": "2026-12-20T16:31:06.927564+00:00"
  },
  "linkedin:4502822653": {
   "job": {
@@ -38,8 +38,50 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-20T16:00:40.467115+00:00"
+  "attempts": 5,
+  "first": "2026-12-20T16:31:06.927520+00:00"
+ },
+ "linkedin:4502823797": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4502823797",
+   "url": "https://eg.linkedin.com/jobs/view/billing-software-tech-sr-specialist-at-vodafone-4502823797",
+   "title": "Billing Software Tech Sr. Specialist",
+   "company": "Vodafone",
+   "location": "Giza, Al Jizah, Egypt",
+   "description": "",
+   "posted_at": "2026-12-20T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T16:31:06.927486+00:00"
+ },
+ "linkedin:4502840197": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4502840197",
+   "url": "https://eg.linkedin.com/jobs/view/charging-software-tech-sr-specialist-at-vodafone-4502840197",
+   "title": "Charging Software Tech Sr. Specialist",
+   "company": "Vodafone",
+   "location": "Giza, Al Jizah, Egypt",
+   "description": "",
+   "posted_at": "2026-12-20T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T16:31:06.927422+00:00"
  },
  "linkedin:4504511602": {
   "job": {
@@ -59,7 +101,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-20T16:00:40.467140+00:00"
+  "attempts": 5,
+  "first": "2026-12-20T16:31:06.927542+00:00"
  }
 }
