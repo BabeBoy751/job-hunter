@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4502803312": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4502803312",
+   "url": "https://eg.linkedin.com/jobs/view/senior-net-developer-at-700apps-4502803312",
+   "title": "Senior .NET Developer",
+   "company": "700apps",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-19T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-20T06:01:14.948938+00:00"
+ }
+}
