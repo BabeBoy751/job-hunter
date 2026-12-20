@@ -333,22 +333,13 @@
   "message_id": "<179778785097.3105.5373633910311296080@jobhunter.local>"
  },
  {
-  "uid": "linkedin:4502823797",
-  "key": "vodafone|billing software tech sr specialist",
-  "title": "Billing Software Tech Sr. Specialist",
-  "company": "Vodafone",
-  "url": "https://eg.linkedin.com/jobs/view/billing-software-tech-sr-specialist-at-vodafone-4502823797",
-  "sent_at": "2026-12-20T19:01:35.248537+00:00",
-  "message_id": "<179779329369.3105.14585680926349265052@jobhunter.local>"
- },
- {
-  "uid": "linkedin:4502840197",
-  "key": "vodafone|charging software tech sr specialist",
-  "title": "Charging Software Tech Sr. Specialist",
-  "company": "Vodafone",
-  "url": "https://eg.linkedin.com/jobs/view/charging-software-tech-sr-specialist-at-vodafone-4502840197",
-  "sent_at": "2026-12-20T19:01:36.350958+00:00",
-  "message_id": "<179779329525.3105.1511902351993697474@jobhunter.local>"
+  "uid": "linkedin:4504510945",
+  "key": "fixed solutions|sr react native developer hybrid",
+  "title": "Sr. React Native Developer-(Hybrid).",
+  "company": "Fixed Solutions",
+  "url": "https://eg.linkedin.com/jobs/view/sr-react-native-developer-hybrid-at-fixed-solutions-4504510945",
+  "sent_at": "2026-12-20T19:03:15.184121+00:00",
+  "message_id": "<179779339239.3248.11846478370073734271@jobhunter.local>"
  },
  {
   "uid": "linkedin:4503616535",
@@ -356,16 +347,25 @@
   "title": "Full-Stack Developer",
   "company": "Nexus Analytica",
   "url": "https://eg.linkedin.com/jobs/view/full-stack-developer-at-nexus-analytica-4503616535",
-  "sent_at": "2026-12-20T19:01:37.450331+00:00",
-  "message_id": "<179779329635.3105.3325254516103497760@jobhunter.local>"
+  "sent_at": "2026-12-20T19:03:17.637255+00:00",
+  "message_id": "<179779339518.3248.6367856361527347786@jobhunter.local>"
  },
  {
-  "uid": "linkedin:4504510945",
-  "key": "fixed solutions|sr react native developer hybrid",
-  "title": "Sr. React Native Developer-(Hybrid).",
-  "company": "Fixed Solutions",
-  "url": "https://eg.linkedin.com/jobs/view/sr-react-native-developer-hybrid-at-fixed-solutions-4504510945",
-  "sent_at": "2026-12-20T19:01:38.533778+00:00",
-  "message_id": "<179779329745.3105.12191265865855805370@jobhunter.local>"
+  "uid": "linkedin:4502840197",
+  "key": "vodafone|charging software tech sr specialist",
+  "title": "Charging Software Tech Sr. Specialist",
+  "company": "Vodafone",
+  "url": "https://eg.linkedin.com/jobs/view/charging-software-tech-sr-specialist-at-vodafone-4502840197",
+  "sent_at": "2026-12-20T19:03:19.328647+00:00",
+  "message_id": "<179779339763.3248.5448016826800707344@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4502823797",
+  "key": "vodafone|billing software tech sr specialist",
+  "title": "Billing Software Tech Sr. Specialist",
+  "company": "Vodafone",
+  "url": "https://eg.linkedin.com/jobs/view/billing-software-tech-sr-specialist-at-vodafone-4502823797",
+  "sent_at": "2026-12-20T19:03:20.181518+00:00",
+  "message_id": "<179779339933.3248.1779165569920685197@jobhunter.local>"
  }
 ]

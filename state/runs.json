@@ -3062,13 +3062,12 @@
   "pending_queue": 0
  },
  {
-  "time": "2026-12-20T21:00:49+02:00",
+  "time": "2026-12-20T21:02:32+02:00",
   "sources": {
    "linkedin": {
-    "fetched": 0,
+    "fetched": 11,
     "blocked": 0,
-    "errors": 0,
-    "skipped": "backoff"
+    "errors": 0
    },
    "workable": {
     "fetched": 2,
@@ -3097,7 +3096,8 @@
   "cv_other_failed": 0,
   "deferred": 0,
   "failed_companies": [
-   "Objects (objects.ws)"
+   "Objects (objects.ws)",
+   "Valeo Egypt"
   ],
   "pending_queue": 0
  }
