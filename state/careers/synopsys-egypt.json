@@ -1,11 +1,12 @@
 {
- "checked": "2026-12-21T12:31:47+00:00",
- "hash": "ddef97842a7e00f0cd4d72bf66314b2d97ce42afef2399f0c0080ab754dc9ea5",
+ "checked": "2026-12-21T19:07:18+00:00",
+ "hash": "d536b552dadfaa0570fa3ed3764eddcef0c7aa9b6f152dab612dfecdbd46e404",
  "jobs": [
   "analog design methodology architect 19051",
   "analog design principal engineer 18339",
   "applications engineering principal engineer",
   "applications engineering staff engineer",
+  "asic digital design architect",
   "asic digital design internship",
   "asic verification principal engineer",
   "channel sales principal",
@@ -19,6 +20,7 @@
   "r d engineering staff engineer",
   "senior business analyst",
   "senior r d engineer",
+  "senior staff detection engineer",
   "software engineering internship ci cd build automation end of studies internship",
   "sr architect applications engineer",
   "staff applications engineer asic physical design tcl python",
