@@ -376,5 +376,23 @@
   "url": "https://eg.linkedin.com/jobs/view/senior-kubernetes-security-engineer-at-dxc-technology-4495384537",
   "sent_at": "2026-12-20T21:59:27.771198+00:00",
   "message_id": "<179780396595.3401.9997289146540182121@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4502846685",
+  "key": "kong|software engineer",
+  "title": "Software Engineer",
+  "company": "KONG GROUP",
+  "url": "https://eg.linkedin.com/jobs/view/software-engineer-at-kong-group-4502846685",
+  "sent_at": "2026-12-21T07:01:28.239417+00:00",
+  "message_id": "<179783648683.3244.17611579236581752475@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4504557293",
+  "key": "alignerr|software engineer ai training",
+  "title": "Software Engineer (AI Training)",
+  "company": "Alignerr",
+  "url": "https://eg.linkedin.com/jobs/view/software-engineer-ai-training-at-alignerr-4504557293",
+  "sent_at": "2026-12-21T07:01:29.280437+00:00",
+  "message_id": "<179783648824.3244.13132474522433941285@jobhunter.local>"
  }
 ]
