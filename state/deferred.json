@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4464022152": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4464022152",
+   "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-java-backend-development-tech-lead-cairo-egypt-at-deloitte-4464022152",
+   "title": "Deloitte Innovation Hub I Java Backend Development Tech Lead, Cairo, Egypt",
+   "company": "Deloitte",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-21T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-21T19:00:48.857973+00:00"
+ }
+}
