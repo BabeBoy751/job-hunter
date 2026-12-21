@@ -294,7 +294,10 @@
   "company": "Valleysoft | Center of Excellence",
   "url": "https://eg.linkedin.com/jobs/view/senior-servicenow-front-end-ui-builder-developer-at-valleysoft-center-of-excellence-4504512648",
   "sent_at": "2026-12-20T15:01:15.123379+00:00",
-  "message_id": "<179777887209.3314.5448299203791851770@jobhunter.local>"
+  "message_id": "<179777887209.3314.5448299203791851770@jobhunter.local>",
+  "urls": [
+   "https://eg.linkedin.com/jobs/view/senior-servicenow-front-end-ui-builder-developer-at-valleysoft-center-of-excellence-4504591566"
+  ]
  },
  {
   "uid": "careers:talabat-egypt:coordinator environmental health safety",
@@ -461,5 +464,14 @@
   "url": "https://eg.linkedin.com/jobs/view/senior-claude-agentic-ai-engineer-at-innovation-consulting-group-icg-4502879208",
   "sent_at": "2026-12-21T11:31:01.590940+00:00",
   "message_id": "<179785266065.3302.11799788334459815047@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4451429089",
+  "key": "rsa security|senior crm developer salesforce and hubspot",
+  "title": "Senior CRM Developer, Salesforce and HubSpot",
+  "company": "RSA Security",
+  "url": "https://eg.linkedin.com/jobs/view/senior-crm-developer-salesforce-and-hubspot-at-rsa-security-4451429089",
+  "sent_at": "2026-12-21T13:23:40.491694+00:00",
+  "message_id": "<179785941890.3296.2837673115813571177@jobhunter.local>"
  }
 ]
