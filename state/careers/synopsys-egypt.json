@@ -1,12 +1,13 @@
 {
- "checked": "2026-12-21T09:31:12+00:00",
- "hash": "c51444dc9df139b5672f5496811cf84cfae73840269020d80ae1f5e03ff859a5",
+ "checked": "2026-12-21T12:31:47+00:00",
+ "hash": "ddef97842a7e00f0cd4d72bf66314b2d97ce42afef2399f0c0080ab754dc9ea5",
  "jobs": [
   "analog design methodology architect 19051",
   "analog design principal engineer 18339",
   "applications engineering principal engineer",
   "applications engineering staff engineer",
   "asic digital design internship",
+  "asic verification principal engineer",
   "channel sales principal",
   "it reliability site associate",
   "master thesis internship a multi mode ring oscillator complementary temperature compensator circuit",
@@ -16,11 +17,14 @@
   "principal application engineer verification",
   "r d engineering architect",
   "r d engineering staff engineer",
+  "senior business analyst",
   "senior r d engineer",
+  "software engineering internship ci cd build automation end of studies internship",
   "sr architect applications engineer",
   "staff applications engineer asic physical design tcl python",
   "staff consulting engineer electronics reliability 20104",
   "summer 2027 engineering simulation software internship",
-  "summer 2027 r d intern ai driven fpga"
+  "summer 2027 r d intern ai driven fpga",
+  "summer intern technical engineering 2027"
  ]
 }
