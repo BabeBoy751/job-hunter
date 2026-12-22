@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-22T06:01:06+00:00",
- "hash": "ade944202828502aade5576ba2fb2c5a9ca2a7da5e48077b1a8e45032346de72",
+ "checked": "2026-12-22T09:31:24+00:00",
+ "hash": "701df2efb1fdac8fe43c72494b3175e1b0360ba5f55faa044cf61b02842c6776",
  "jobs": [
   "analog design methodology architect 19051",
   "analog design principal engineer 18339",
@@ -25,12 +25,16 @@
   "senior staff detection engineer",
   "software engineering internship ci cd build automation end of studies internship",
   "sr architect applications engineer",
+  "sr director emulation",
   "sr staff pcb design engineer",
   "staff applications engineer",
   "staff applications engineer asic physical design tcl python",
   "staff consulting engineer electronics reliability 20104",
   "summer 2027 engineering simulation software internship",
+  "summer 2027 gpu accelerated design analysis verification intern",
   "summer 2027 r d intern ai driven fpga",
-  "summer intern technical engineering 2027"
+  "summer intern technical engineering 2027",
+  "technical engineering intern 20202",
+  "technical engineering intern 20203"
  ]
 }
