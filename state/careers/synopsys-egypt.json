@@ -1,9 +1,10 @@
 {
- "checked": "2026-12-22T09:31:24+00:00",
- "hash": "701df2efb1fdac8fe43c72494b3175e1b0360ba5f55faa044cf61b02842c6776",
+ "checked": "2026-12-22T13:00:57+00:00",
+ "hash": "386981e7fffd79b863bfed9963ac2db338d02e36c7b816f973c6d57291a0d68a",
  "jobs": [
   "analog design methodology architect 19051",
   "analog design principal engineer 18339",
+  "analog mixed signal design apprenticeship",
   "applications engineering principal engineer",
   "applications engineering staff engineer",
   "asic digital design architect",
@@ -22,6 +23,7 @@
   "r d engineering staff engineer",
   "senior business analyst",
   "senior r d engineer",
+  "senior staff asic verification engineer",
   "senior staff detection engineer",
   "software engineering internship ci cd build automation end of studies internship",
   "sr architect applications engineer",
