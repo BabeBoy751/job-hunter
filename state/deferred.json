@@ -1,11 +1,11 @@
 {
- "linkedin:4487144820": {
+ "linkedin:4489478184": {
   "job": {
    "source": "linkedin",
-   "source_id": "4487144820",
-   "url": "https://eg.linkedin.com/jobs/view/etic-fullstack-developer-python-senior-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487144820",
-   "title": "ETIC, Fullstack Developer (Python) - Senior Associate",
-   "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
+   "source_id": "4489478184",
+   "url": "https://eg.linkedin.com/jobs/view/senior-web-engineer-at-canonical-4489478184",
+   "title": "Senior Web Engineer",
+   "company": "Canonical",
    "location": "Cairo, Cairo, Egypt",
    "description": "",
    "posted_at": "2026-12-22T00:00:00",
@@ -17,28 +17,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 6,
-  "first": "2026-12-22T15:30:43.026996+00:00"
- },
- "linkedin:4489168624": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4489168624",
-   "url": "https://eg.linkedin.com/jobs/view/mid-level-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489168624",
-   "title": "Mid-level Backend Engineer - Node.js & NestJS - Remote - Egypt",
-   "company": "FullStack",
-   "location": "El Mansoura, Ad Daqahliyah, Egypt",
-   "description": "",
-   "posted_at": "2026-12-22T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-22T15:30:43.027028+00:00"
+  "attempts": 1,
+  "first": "2026-12-22T16:01:41.798918+00:00"
  }
 }
