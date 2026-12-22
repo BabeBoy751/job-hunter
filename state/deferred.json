@@ -1,27 +1,4 @@
 {
- "linkedin:4489170618": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4489170618",
-   "url": "https://eg.linkedin.com/jobs/view/mid-level-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489170618",
-   "title": "Mid-level Backend Engineer - Node.js & NestJS - Remote - Egypt",
-   "company": "FullStack",
-   "location": "Port Said, Bur Sa'id, Egypt",
-   "description": "",
-   "posted_at": "2026-12-22T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": [
-    "https://eg.linkedin.com/jobs/view/mid-level-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489168624"
-   ]
-  },
-  "attempts": 1,
-  "first": "2026-12-22T16:03:26.887840+00:00"
- },
  "linkedin:4489478184": {
   "job": {
    "source": "linkedin",
@@ -40,7 +17,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 1,
-  "first": "2026-12-22T16:03:26.887931+00:00"
+  "attempts": 2,
+  "first": "2026-12-22T16:48:37.024067+00:00"
  }
 }
