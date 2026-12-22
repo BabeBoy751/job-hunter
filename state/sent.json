@@ -168,7 +168,10 @@
   "company": "IBM",
   "url": "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-ibm-4493842323",
   "sent_at": "2026-12-19T15:01:12.641936+00:00",
-  "message_id": "<179769247051.3092.17028870603850064959@jobhunter.local>"
+  "message_id": "<179769247051.3092.17028870603850064959@jobhunter.local>",
+  "urls": [
+   "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-ibm-4494831796"
+  ]
  },
  {
   "uid": "workable:22d657af-5e6f-41bf-a415-379b8c626da7",
@@ -590,5 +593,14 @@
   "url": "https://eg.linkedin.com/jobs/view/etic-full-stack-developer-python-manager-at-pwc-egypt-technology-and-innovation-centre-etic-4487145828",
   "sent_at": "2026-12-22T11:31:19.777801+00:00",
   "message_id": "<179793907811.3100.8906240897473205407@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4505182816",
+  "key": "amazon|software development engineer forecast and build at goes tech",
+  "title": "Software Development Engineer, Forecast and Build at GOES TECH",
+  "company": "Amazon",
+  "url": "https://eg.linkedin.com/jobs/view/software-development-engineer-forecast-and-build-at-goes-tech-at-amazon-4505182816",
+  "sent_at": "2026-12-22T13:20:28.931340+00:00",
+  "message_id": "<179794562633.3315.7446386373975759830@jobhunter.local>"
  }
 ]
