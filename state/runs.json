@@ -5899,5 +5899,45 @@
   "deferred": 0,
   "failed_companies": [],
   "pending_queue": 0
+ },
+ {
+  "time": "2026-12-22T21:12:16+02:00",
+  "sources": {
+   "linkedin": {
+    "fetched": 0,
+    "blocked": 0,
+    "errors": 0,
+    "skipped": "backoff"
+   },
+   "workable": {
+    "fetched": 1,
+    "blocked": 0,
+    "errors": 0
+   },
+   "ats": {
+    "fetched": 10,
+    "blocked": 0,
+    "errors": 0
+   },
+   "careers": {
+    "fetched": 4,
+    "blocked": 0,
+    "errors": 0
+   }
+  },
+  "new": 4,
+  "kept": 0,
+  "sent": 0,
+  "pending": 0,
+  "followups": 0,
+  "errors": [],
+  "cv_made": 0,
+  "cv_llm_failed": 0,
+  "cv_other_failed": 0,
+  "deferred": 0,
+  "failed_companies": [
+   "Objects (objects.ws)"
+  ],
+  "pending_queue": 0
  }
 ]
