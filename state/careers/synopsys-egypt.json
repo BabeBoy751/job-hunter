@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-21T19:07:18+00:00",
- "hash": "d536b552dadfaa0570fa3ed3764eddcef0c7aa9b6f152dab612dfecdbd46e404",
+ "checked": "2026-12-22T06:01:06+00:00",
+ "hash": "ade944202828502aade5576ba2fb2c5a9ca2a7da5e48077b1a8e45032346de72",
  "jobs": [
   "analog design methodology architect 19051",
   "analog design principal engineer 18339",
@@ -8,8 +8,10 @@
   "applications engineering staff engineer",
   "asic digital design architect",
   "asic digital design internship",
+  "asic digital design staff engineer 19979",
   "asic verification principal engineer",
   "channel sales principal",
+  "computational mechanics meshing summer 2027 internship",
   "it reliability site associate",
   "master thesis internship a multi mode ring oscillator complementary temperature compensator circuit",
   "master thesis internship a physically unclonable function puf",
@@ -23,6 +25,8 @@
   "senior staff detection engineer",
   "software engineering internship ci cd build automation end of studies internship",
   "sr architect applications engineer",
+  "sr staff pcb design engineer",
+  "staff applications engineer",
   "staff applications engineer asic physical design tcl python",
   "staff consulting engineer electronics reliability 20104",
   "summer 2027 engineering simulation software internship",
