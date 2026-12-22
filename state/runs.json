@@ -5665,7 +5665,7 @@
   "pending_queue": 0
  },
  {
-  "time": "2026-12-22T18:00:57+02:00",
+  "time": "2026-12-22T18:02:29+02:00",
   "sources": {
    "linkedin": {
     "fetched": 10,
@@ -5678,7 +5678,7 @@
     "errors": 0
    },
    "ats": {
-    "fetched": 10,
+    "fetched": 5,
     "blocked": 0,
     "errors": 0
    },
@@ -5688,7 +5688,7 @@
     "errors": 0
    }
   },
-  "new": 7,
+  "new": 5,
   "kept": 2,
   "sent": 2,
   "pending": 0,
@@ -5697,9 +5697,10 @@
   "cv_made": 0,
   "cv_llm_failed": 0,
   "cv_other_failed": 0,
-  "deferred": 1,
+  "deferred": 2,
   "failed_companies": [
-   "Objects (objects.ws)"
+   "Objects (objects.ws)",
+   "Yassir"
   ],
   "pending_queue": 0
  }
