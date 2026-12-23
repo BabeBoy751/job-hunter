@@ -7044,10 +7044,10 @@
   "pending_queue": 0
  },
  {
-  "time": "2026-12-23T18:00:45+02:00",
+  "time": "2026-12-23T18:02:18+02:00",
   "sources": {
    "linkedin": {
-    "fetched": 0,
+    "fetched": 3,
     "blocked": 1,
     "errors": 0
    },
@@ -7078,7 +7078,8 @@
   "cv_other_failed": 0,
   "deferred": 0,
   "failed_companies": [
-   "Objects (objects.ws)"
+   "Objects (objects.ws)",
+   "Rabbit Technology for Smart Software Solutions"
   ],
   "pending_queue": 0
  }
