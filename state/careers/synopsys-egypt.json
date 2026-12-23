@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-23T09:31:12+00:00",
- "hash": "bb4e94577771f14e471bd49ed906ad884a82e24e18d4542aa195df3acb4ad237",
+ "checked": "2026-12-23T13:00:49+00:00",
+ "hash": "b202dde705fcef90393efa9d7921d26421225a8d0bc2e73d91b5a46b5c01f5c9",
  "jobs": [
   "analog design methodology architect 19051",
   "analog design principal engineer 18339",
@@ -9,6 +9,7 @@
   "applications engineering sr staff engineer sta primetime",
   "applications engineering staff engineer",
   "applications engineering staff engineer primetime",
+  "applications engineering staff engineer sta primetime",
   "asic digital design architect",
   "asic digital design internship",
   "asic digital design staff engineer 19979",
@@ -34,9 +35,11 @@
   "software engineering internship ci cd build automation end of studies internship",
   "sr architect applications engineer",
   "sr director emulation",
+  "sr software engineer eda r d",
   "sr staff pcb design engineer",
   "staff applications engineer",
   "staff applications engineer asic physical design tcl python",
+  "staff applications engineer emulation prototyping",
   "staff consulting engineer electronics reliability 20104",
   "staff engineer signal and power integrity hfss",
   "summer 2027 ai engineer intern",
