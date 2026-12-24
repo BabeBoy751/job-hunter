@@ -830,5 +830,32 @@
   "url": "https://jobs.ashbyhq.com/thndr/98bb3706-a6c5-42ce-98a7-e2d6caa5bc4c",
   "sent_at": "2026-12-24T09:01:37.353812+00:00",
   "message_id": "<179810289630.3107.7843432270536555426@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4487944308",
+  "key": "siemens|senior software engineer backend",
+  "title": "Senior Software Engineer - Backend",
+  "company": "Siemens",
+  "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-backend-at-siemens-4487944308",
+  "sent_at": "2026-12-24T17:00:51.766250+00:00",
+  "message_id": "<179813164997.3802.10158589844801565554@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4489650006",
+  "key": "canonical|senior software engineer backend",
+  "title": "Senior Software Engineer (Backend)",
+  "company": "Canonical",
+  "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-backend-at-canonical-4489650006",
+  "sent_at": "2026-12-24T17:00:53.006322+00:00",
+  "message_id": "<179813165176.3802.11467114641139847339@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4464314227",
+  "key": "deloitte|deloitte innovation hub i python backend development tech lead cairo",
+  "title": "Deloitte Innovation Hub I Python Backend Development Tech Lead, Cairo, Egypt",
+  "company": "Deloitte",
+  "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-python-backend-development-tech-lead-cairo-egypt-at-deloitte-4464314227",
+  "sent_at": "2026-12-24T17:00:54.024716+00:00",
+  "message_id": "<179813165300.3802.13009058929999090090@jobhunter.local>"
  }
 ]

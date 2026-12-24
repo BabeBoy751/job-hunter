@@ -17,29 +17,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-24T16:30:45.748451+00:00"
- },
- "linkedin:4487944308": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4487944308",
-   "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-backend-at-siemens-4487944308",
-   "title": "Senior Software Engineer - Backend",
-   "company": "Siemens",
-   "location": "Qesm 2nd New Cairo, Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-24T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-24T16:30:45.748501+00:00"
+  "attempts": 4,
+  "first": "2026-12-24T17:00:49.904940+00:00"
  },
  "linkedin:4489626260": {
   "job": {
@@ -59,8 +38,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-24T16:30:45.748535+00:00"
+  "attempts": 4,
+  "first": "2026-12-24T17:00:49.904901+00:00"
  },
  "linkedin:4489633459": {
   "job": {
@@ -80,15 +59,15 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-24T16:30:45.748559+00:00"
+  "attempts": 4,
+  "first": "2026-12-24T17:00:49.904714+00:00"
  },
- "linkedin:4489650006": {
+ "linkedin:4489637510": {
   "job": {
    "source": "linkedin",
-   "source_id": "4489650006",
-   "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-backend-at-canonical-4489650006",
-   "title": "Senior Software Engineer (Backend)",
+   "source_id": "4489637510",
+   "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-python-golang-kubernetes-at-canonical-4489637510",
+   "title": "Senior Software Engineer - Python/Golang - Kubernetes",
    "company": "Canonical",
    "location": "Cairo, Cairo, Egypt",
    "description": "",
@@ -101,14 +80,14 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 6,
-  "first": "2026-12-24T16:30:45.748584+00:00"
+  "attempts": 1,
+  "first": "2026-12-24T17:00:49.904849+00:00"
  },
- "linkedin:4503891025": {
+ "linkedin:4503885303": {
   "job": {
    "source": "linkedin",
-   "source_id": "4503891025",
-   "url": "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503891025",
+   "source_id": "4503885303",
+   "url": "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503885303",
    "title": "Application Developer-SAP ABAP",
    "company": "IBM",
    "location": "Giza, Cairo, Egypt",
@@ -120,10 +99,12 @@
    "track": null,
    "years_required": null,
    "missing_skills": [],
-   "extra_urls": []
+   "extra_urls": [
+    "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503891025"
+   ]
   },
-  "attempts": 3,
-  "first": "2026-12-24T16:30:45.748605+00:00"
+  "attempts": 1,
+  "first": "2026-12-24T17:00:49.904968+00:00"
  },
  "linkedin:4506181406": {
   "job": {
@@ -143,7 +124,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 6,
-  "first": "2026-12-24T16:30:45.748625+00:00"
+  "attempts": 7,
+  "first": "2026-12-24T17:00:49.904637+00:00"
  }
 }
