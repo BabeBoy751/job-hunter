@@ -910,7 +910,10 @@
   "company": "IBM",
   "url": "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503891025",
   "sent_at": "2026-12-24T18:31:17.451190+00:00",
-  "message_id": "<179813707653.3287.8278671916403245438@jobhunter.local>"
+  "message_id": "<179813707653.3287.8278671916403245438@jobhunter.local>",
+  "urls": [
+   "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503885304"
+  ]
  },
  {
   "uid": "linkedin:4506149873",
@@ -920,5 +923,14 @@
   "url": "https://eg.linkedin.com/jobs/view/senior-dynamics-365-developers-at-advansys-4506149873",
   "sent_at": "2026-12-24T18:31:18.403269+00:00",
   "message_id": "<179813707745.3287.8424364735403022752@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4478920126",
+  "key": "hitachi rail|senior embedded application development lead",
+  "title": "Senior Embedded Application Development Lead",
+  "company": "Hitachi Rail",
+  "url": "https://eg.linkedin.com/jobs/view/senior-embedded-application-development-lead-at-hitachi-rail-4478920126",
+  "sent_at": "2026-12-24T20:31:11.974226+00:00",
+  "message_id": "<179814426950.3109.9257971560040552384@jobhunter.local>"
  }
 ]
