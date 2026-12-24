@@ -866,5 +866,59 @@
   "url": "https://eg.linkedin.com/jobs/view/senior-ios-developer-at-systems-limited-egypt-4506181406",
   "sent_at": "2026-12-24T17:30:47.337775+00:00",
   "message_id": "<179813344482.3314.10482248603234295049@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4489633459",
+  "key": "canonical|senior juju software engineer go",
+  "title": "Senior Juju Software Engineer (Go)",
+  "company": "Canonical",
+  "url": "https://eg.linkedin.com/jobs/view/senior-juju-software-engineer-go-at-canonical-4489633459",
+  "sent_at": "2026-12-24T18:31:13.758178+00:00",
+  "message_id": "<179813707275.3287.3076372048177543418@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4489637510",
+  "key": "canonical|senior software engineer python golang kubernetes",
+  "title": "Senior Software Engineer - Python/Golang - Kubernetes",
+  "company": "Canonical",
+  "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-python-golang-kubernetes-at-canonical-4489637510",
+  "sent_at": "2026-12-24T18:31:14.587607+00:00",
+  "message_id": "<179813707376.3287.16839629733300838492@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4489626260",
+  "key": "fullstack|senior backend engineer node js nestjs remote",
+  "title": "Senior Backend Engineer - Node.js & NestJS - Remote - Egypt",
+  "company": "FullStack",
+  "url": "https://eg.linkedin.com/jobs/view/senior-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489626260",
+  "sent_at": "2026-12-24T18:31:15.613067+00:00",
+  "message_id": "<179813707459.3287.15926036012730875569@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4478918161",
+  "key": "hitachi rail|embedded application developer",
+  "title": "Embedded Application Developer",
+  "company": "Hitachi Rail",
+  "url": "https://eg.linkedin.com/jobs/view/embedded-application-developer-at-hitachi-rail-4478918161",
+  "sent_at": "2026-12-24T18:31:16.527910+00:00",
+  "message_id": "<179813707561.3287.5799283154274740644@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4503891025",
+  "key": "ibm|application developer sap abap",
+  "title": "Application Developer-SAP ABAP",
+  "company": "IBM",
+  "url": "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503891025",
+  "sent_at": "2026-12-24T18:31:17.451190+00:00",
+  "message_id": "<179813707653.3287.8278671916403245438@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4506149873",
+  "key": "advansys|senior dynamics 365 developers",
+  "title": "Senior Dynamics 365 Developers",
+  "company": "Advansys",
+  "url": "https://eg.linkedin.com/jobs/view/senior-dynamics-365-developers-at-advansys-4506149873",
+  "sent_at": "2026-12-24T18:31:18.403269+00:00",
+  "message_id": "<179813707745.3287.8424364735403022752@jobhunter.local>"
  }
 ]
