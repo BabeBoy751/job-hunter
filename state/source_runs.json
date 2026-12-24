@@ -1,18 +1,18 @@
 {
  "ats": {
-  "last_run": "2026-12-24T15:31:10.073593+00:00",
+  "last_run": "2026-12-24T19:00:48.370181+00:00",
   "blocked_until": null
  },
  "careers": {
-  "last_run": "2026-12-24T15:31:32.848981+00:00",
+  "last_run": "2026-12-24T19:01:04.736435+00:00",
   "blocked_until": null
  },
  "linkedin": {
   "last_run": "2026-12-24T18:30:47.520528+00:00",
-  "blocked_until": null
+  "blocked_until": "2026-12-24T20:00:38.842266+00:00"
  },
  "workable": {
-  "last_run": "2026-12-24T18:30:48.160983+00:00",
+  "last_run": "2026-12-24T19:00:40.000922+00:00",
   "blocked_until": null
  }
 }
