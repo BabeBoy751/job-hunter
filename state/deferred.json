@@ -17,8 +17,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-24T17:00:49.904940+00:00"
+  "attempts": 5,
+  "first": "2026-12-24T17:30:44.744988+00:00"
  },
  "linkedin:4489626260": {
   "job": {
@@ -38,8 +38,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-24T17:00:49.904901+00:00"
+  "attempts": 5,
+  "first": "2026-12-24T17:30:44.745035+00:00"
  },
  "linkedin:4489633459": {
   "job": {
@@ -59,8 +59,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-24T17:00:49.904714+00:00"
+  "attempts": 5,
+  "first": "2026-12-24T17:30:44.745068+00:00"
  },
  "linkedin:4489637510": {
   "job": {
@@ -80,8 +80,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 1,
-  "first": "2026-12-24T17:00:49.904849+00:00"
+  "attempts": 2,
+  "first": "2026-12-24T17:30:44.745096+00:00"
  },
  "linkedin:4503885303": {
   "job": {
@@ -103,28 +103,7 @@
     "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503891025"
    ]
   },
-  "attempts": 1,
-  "first": "2026-12-24T17:00:49.904968+00:00"
- },
- "linkedin:4506181406": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4506181406",
-   "url": "https://eg.linkedin.com/jobs/view/senior-ios-developer-at-systems-limited-egypt-4506181406",
-   "title": "Senior IOS Developer",
-   "company": "Systems Limited - Egypt",
-   "location": "6th of October, Al Jizah, Egypt",
-   "description": "",
-   "posted_at": "2026-12-24T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 7,
-  "first": "2026-12-24T17:00:49.904637+00:00"
+  "attempts": 2,
+  "first": "2026-12-24T17:30:44.745123+00:00"
  }
 }
