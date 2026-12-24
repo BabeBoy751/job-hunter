@@ -1,4 +1,25 @@
 {
+ "linkedin:4478918161": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4478918161",
+   "url": "https://eg.linkedin.com/jobs/view/embedded-application-developer-at-hitachi-rail-4478918161",
+   "title": "Embedded Application Developer",
+   "company": "Hitachi Rail",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-24T15:31:32.906387+00:00"
+ },
  "linkedin:4487944308": {
   "job": {
    "source": "linkedin",
@@ -17,8 +38,50 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-24T15:00:46.008999+00:00"
+  "attempts": 4,
+  "first": "2026-12-24T15:31:32.906345+00:00"
+ },
+ "linkedin:4489626260": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4489626260",
+   "url": "https://eg.linkedin.com/jobs/view/senior-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489626260",
+   "title": "Senior Backend Engineer - Node.js & NestJS - Remote - Egypt",
+   "company": "FullStack",
+   "location": "Alexandria, Alexandria, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-24T15:31:32.906369+00:00"
+ },
+ "linkedin:4489633459": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4489633459",
+   "url": "https://eg.linkedin.com/jobs/view/senior-juju-software-engineer-go-at-canonical-4489633459",
+   "title": "Senior Juju Software Engineer (Go)",
+   "company": "Canonical",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-24T15:31:32.906317+00:00"
  },
  "linkedin:4489650006": {
   "job": {
@@ -38,8 +101,29 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-24T15:00:46.009034+00:00"
+  "attempts": 4,
+  "first": "2026-12-24T15:31:32.906423+00:00"
+ },
+ "linkedin:4503891025": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4503891025",
+   "url": "https://eg.linkedin.com/jobs/view/application-developer-sap-abap-at-ibm-4503891025",
+   "title": "Application Developer-SAP ABAP",
+   "company": "IBM",
+   "location": "Giza, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-24T15:31:32.906405+00:00"
  },
  "linkedin:4506181406": {
   "job": {
@@ -59,7 +143,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-24T15:00:46.009056+00:00"
+  "attempts": 4,
+  "first": "2026-12-24T15:31:32.906249+00:00"
  }
 }
