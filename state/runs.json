@@ -1,55 +1,5 @@
 [
  {
-  "time": "2026-12-19T08:01:10+02:00",
-  "sources": {
-   "linkedin": {
-    "fetched": 0,
-    "blocked": 1,
-    "errors": 0
-   },
-   "workable": {
-    "fetched": 0,
-    "blocked": 0,
-    "errors": 0
-   },
-   "ats": {
-    "fetched": 0,
-    "blocked": 0,
-    "errors": 0
-   },
-   "careers": {
-    "fetched": 0,
-    "blocked": 0,
-    "errors": 0
-   }
-  },
-  "new": 0,
-  "kept": 0,
-  "sent": 0,
-  "pending": 0,
-  "followups": 0,
-  "errors": [],
-  "cv_made": 0,
-  "cv_llm_failed": 0,
-  "cv_other_failed": 0,
-  "deferred": 0,
-  "failed_companies": [
-   "Amazon Egypt",
-   "Brimore",
-   "Careem Egypt",
-   "Concentrix Egypt",
-   "Dubizzle Egypt (OLX)",
-   "Etisalat by e& Egypt",
-   "Giza Systems",
-   "Integrated Solutions for Ports (ISFP)",
-   "Link Development",
-   "Sonamak",
-   "Vodafone Cash / Telecom Egypt",
-   "_VOIS (Vodafone Intelligent Solutions)"
-  ],
-  "pending_queue": 0
- },
- {
   "time": "2026-12-19T08:30:36+02:00",
   "sources": {
    "linkedin": {
@@ -7880,6 +7830,46 @@
  },
  {
   "time": "2026-12-24T15:19:24+02:00",
+  "sources": {
+   "linkedin": {
+    "fetched": 0,
+    "blocked": 0,
+    "errors": 0,
+    "skipped": "backoff"
+   },
+   "workable": {
+    "fetched": 1,
+    "blocked": 0,
+    "errors": 0
+   },
+   "ats": {
+    "fetched": 0,
+    "blocked": 0,
+    "errors": 0,
+    "skipped": "interval"
+   },
+   "careers": {
+    "fetched": 0,
+    "blocked": 0,
+    "errors": 0,
+    "skipped": "interval"
+   }
+  },
+  "new": 0,
+  "kept": 0,
+  "sent": 0,
+  "pending": 0,
+  "followups": 0,
+  "errors": [],
+  "cv_made": 0,
+  "cv_llm_failed": 0,
+  "cv_other_failed": 0,
+  "deferred": 0,
+  "failed_companies": [],
+  "pending_queue": 0
+ },
+ {
+  "time": "2026-12-24T15:30:44+02:00",
   "sources": {
    "linkedin": {
     "fetched": 0,
