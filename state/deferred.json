@@ -1,1 +1,65 @@
-{}
+{
+ "linkedin:4487944308": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4487944308",
+   "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-backend-at-siemens-4487944308",
+   "title": "Senior Software Engineer - Backend",
+   "company": "Siemens",
+   "location": "Qesm 2nd New Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-24T14:01:26.842731+00:00"
+ },
+ "linkedin:4489650006": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4489650006",
+   "url": "https://eg.linkedin.com/jobs/view/senior-software-engineer-backend-at-canonical-4489650006",
+   "title": "Senior Software Engineer (Backend)",
+   "company": "Canonical",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-24T14:01:26.842755+00:00"
+ },
+ "linkedin:4506181406": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4506181406",
+   "url": "https://eg.linkedin.com/jobs/view/senior-ios-developer-at-systems-limited-egypt-4506181406",
+   "title": "Senior IOS Developer",
+   "company": "Systems Limited - Egypt",
+   "location": "6th of October, Al Jizah, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-24T14:01:26.842681+00:00"
+ }
+}
