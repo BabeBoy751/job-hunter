@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4445387885": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4445387885",
+   "url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-senior-ai-ml-engineer-cairo-egypt-at-deloitte-4445387885",
+   "title": "Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt",
+   "company": "Deloitte",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-24T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-25T13:30:46.925733+00:00"
+ }
+}
