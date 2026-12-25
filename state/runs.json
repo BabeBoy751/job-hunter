@@ -7858,11 +7858,11 @@
   "pending_queue": 0
  },
  {
-  "time": "2026-12-25T21:01:04+02:00",
+  "time": "2026-12-25T21:02:33+02:00",
   "sources": {
    "linkedin": {
     "fetched": 7,
-    "blocked": 0,
+    "blocked": 1,
     "errors": 0
    },
    "workable": {
@@ -7882,15 +7882,15 @@
    }
   },
   "new": 5,
-  "kept": 3,
-  "sent": 3,
+  "kept": 2,
+  "sent": 2,
   "pending": 0,
   "followups": 0,
   "errors": [],
   "cv_made": 1,
   "cv_llm_failed": 0,
   "cv_other_failed": 0,
-  "deferred": 0,
+  "deferred": 1,
   "failed_companies": [
    "Objects (objects.ws)"
   ],

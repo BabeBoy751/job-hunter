@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4473293724": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4473293724",
+   "url": "https://eg.linkedin.com/jobs/view/professional-data-engineer-at-property-finder-4473293724",
+   "title": "Professional Data Engineer",
+   "company": "Property Finder",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-25T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-25T19:03:15.051042+00:00"
+ }
+}
