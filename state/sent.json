@@ -941,5 +941,41 @@
   "url": "https://eg.linkedin.com/jobs/view/senior-fullstack-software-engineer-at-property-finder-4475901307",
   "sent_at": "2026-12-25T08:30:53.354325+00:00",
   "message_id": "<179818745188.3324.4549343975326785515@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4505248194",
+  "key": "|ios",
+  "title": "iOS 开发员",
+  "company": "思迅软件",
+  "url": "https://eg.linkedin.com/jobs/view/ios-%E5%BC%80%E5%8F%91%E5%91%98-at-%E6%80%9D%E8%BF%85%E8%BD%AF%E4%BB%B6-4505248194",
+  "sent_at": "2026-12-25T13:11:09.497686+00:00",
+  "message_id": "<179820426857.3095.12866353933453973879@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4506152250",
+  "key": "hakk da an ibm|application developer mulesoft",
+  "title": "Application Developer-Mulesoft",
+  "company": "Hakkōda, an IBM Company",
+  "url": "https://eg.linkedin.com/jobs/view/application-developer-mulesoft-at-hakk%C5%8Dda-an-ibm-company-4506152250",
+  "sent_at": "2026-12-25T13:11:10.323574+00:00",
+  "message_id": "<179820426950.3095.14300245239446850782@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4341043275",
+  "key": "arrow electronics|senior ai engineer senior machine learning engineer",
+  "title": "Senior AI Engineer / Senior Machine Learning Engineer",
+  "company": "Arrow Electronics",
+  "url": "https://eg.linkedin.com/jobs/view/senior-ai-engineer-senior-machine-learning-engineer-at-arrow-electronics-4341043275",
+  "sent_at": "2026-12-25T13:11:12.013769+00:00",
+  "message_id": "<179820427043.3095.7651258836023955789@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4505207162",
+  "key": "link datacenter|data engineer",
+  "title": "Data Engineer",
+  "company": "Link Datacenter",
+  "url": "https://eg.linkedin.com/jobs/view/data-engineer-at-link-datacenter-4505207162",
+  "sent_at": "2026-12-25T13:11:12.805647+00:00",
+  "message_id": "<179820427201.3095.11459693566836969319@jobhunter.local>"
  }
 ]
