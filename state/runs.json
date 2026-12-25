@@ -1,44 +1,5 @@
 [
  {
-  "time": "2026-12-19T17:00:40+02:00",
-  "sources": {
-   "linkedin": {
-    "fetched": 10,
-    "blocked": 0,
-    "errors": 0
-   },
-   "workable": {
-    "fetched": 2,
-    "blocked": 0,
-    "errors": 0
-   },
-   "ats": {
-    "fetched": 0,
-    "blocked": 0,
-    "errors": 0,
-    "skipped": "interval"
-   },
-   "careers": {
-    "fetched": 0,
-    "blocked": 0,
-    "errors": 0,
-    "skipped": "interval"
-   }
-  },
-  "new": 6,
-  "kept": 6,
-  "sent": 6,
-  "pending": 0,
-  "followups": 0,
-  "errors": [],
-  "cv_made": 0,
-  "cv_llm_failed": 0,
-  "cv_other_failed": 0,
-  "deferred": 0,
-  "failed_companies": [],
-  "pending_queue": 0
- },
- {
   "time": "2026-12-19T17:30:43+02:00",
   "sources": {
    "linkedin": {
@@ -7861,6 +7822,45 @@
     "blocked": 0,
     "errors": 0,
     "skipped": "backoff"
+   },
+   "workable": {
+    "fetched": 1,
+    "blocked": 0,
+    "errors": 0
+   },
+   "ats": {
+    "fetched": 0,
+    "blocked": 0,
+    "errors": 0,
+    "skipped": "interval"
+   },
+   "careers": {
+    "fetched": 0,
+    "blocked": 0,
+    "errors": 0,
+    "skipped": "interval"
+   }
+  },
+  "new": 0,
+  "kept": 0,
+  "sent": 0,
+  "pending": 0,
+  "followups": 0,
+  "errors": [],
+  "cv_made": 0,
+  "cv_llm_failed": 0,
+  "cv_other_failed": 0,
+  "deferred": 0,
+  "failed_companies": [],
+  "pending_queue": 0
+ },
+ {
+  "time": "2026-12-25T09:01:05+02:00",
+  "sources": {
+   "linkedin": {
+    "fetched": 0,
+    "blocked": 1,
+    "errors": 0
    },
    "workable": {
     "fetched": 1,
