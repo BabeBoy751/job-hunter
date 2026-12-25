@@ -1,1 +1,44 @@
-{}
+{
+ "linkedin:4464368091": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4464368091",
+   "url": "https://eg.linkedin.com/jobs/view/graduate-in-training-program-git-embedded-software-at-valeo-4464368091",
+   "title": "Graduate In Training Program (GIT), Embedded Software",
+   "company": "Valeo",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-25T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-25T15:57:19.946117+00:00"
+ },
+ "linkedin:4495719138": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4495719138",
+   "url": "https://eg.linkedin.com/jobs/view/application-architect-mulesoft-at-ibm-4495719138",
+   "title": "Application Architect - Mulesoft",
+   "company": "IBM",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-25T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-25T15:57:19.946170+00:00"
+ }
+}
