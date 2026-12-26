@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4482470650": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4482470650",
+   "url": "https://eg.linkedin.com/jobs/view/full-stack-developer-relocation-to-alexandria-at-easygenerator-4482470650",
+   "title": "Full Stack Developer (Relocation to Alexandria)",
+   "company": "Easygenerator",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-26T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-26T11:30:49.939290+00:00"
+ }
+}
