@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4505261682": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4505261682",
+   "url": "https://eg.linkedin.com/jobs/view/engineering-manager-net-and-angular-at-gs1-egypt-4505261682",
+   "title": "Engineering Manager (.NET and Angular)",
+   "company": "GS1 Egypt",
+   "location": "Egypt",
+   "description": "",
+   "posted_at": "2026-12-25T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-26T07:17:28.963943+00:00"
+ }
+}
