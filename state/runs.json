@@ -7867,10 +7867,10 @@
   "pending_queue": 0
  },
  {
-  "time": "2026-12-27T20:59:56+02:00",
+  "time": "2026-12-27T21:00:55+02:00",
   "sources": {
    "linkedin": {
-    "fetched": 0,
+    "fetched": 1,
     "blocked": 1,
     "errors": 0
    },
