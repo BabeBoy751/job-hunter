@@ -1,25 +1,4 @@
 {
- "linkedin:4481040865": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4481040865",
-   "url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-saas-consultant-contractor-for-pharos-team-french-speaking-at-oracle-4481040865",
-   "title": "Oracle Consulting – SaaS Consultant (Contractor for Pharos team) - French Speaking",
-   "company": "Oracle",
-   "location": "Egypt",
-   "description": "",
-   "posted_at": "2026-12-27T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-27T13:00:56.743218+00:00"
- },
  "linkedin:4506652024": {
   "job": {
    "source": "linkedin",
@@ -38,7 +17,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-27T13:00:56.743263+00:00"
+  "attempts": 4,
+  "first": "2026-12-27T13:08:34.445093+00:00"
  }
 }
