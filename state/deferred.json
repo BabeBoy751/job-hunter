@@ -1,1 +1,65 @@
-{}
+{
+ "linkedin:4481040865": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4481040865",
+   "url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-saas-consultant-contractor-for-pharos-team-french-speaking-at-oracle-4481040865",
+   "title": "Oracle Consulting – SaaS Consultant (Contractor for Pharos team) - French Speaking",
+   "company": "Oracle",
+   "location": "Egypt",
+   "description": "",
+   "posted_at": "2026-12-27T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-27T10:31:10.994317+00:00"
+ },
+ "linkedin:4506630628": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4506630628",
+   "url": "https://eg.linkedin.com/jobs/view/ai-ml-developer-at-tp-4506630628",
+   "title": "AI/ML Developer",
+   "company": "TP",
+   "location": "Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-27T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-27T10:31:10.994200+00:00"
+ },
+ "linkedin:4506631610": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4506631610",
+   "url": "https://eg.linkedin.com/jobs/view/ai-automation-analyst-at-tp-4506631610",
+   "title": "AI & Automation Analyst",
+   "company": "TP",
+   "location": "Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-27T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-27T10:31:10.994275+00:00"
+ }
+}
