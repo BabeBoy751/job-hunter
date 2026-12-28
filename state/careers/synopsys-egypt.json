@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-28T12:31:24+00:00",
- "hash": "bbf5fc01a88bb23bc30a0da73e47e5e72d08a8de05ca84cdf51e6e4100e39d39",
+ "checked": "2026-12-28T19:10:12+00:00",
+ "hash": "2458905aeab7dbb06da352eaade6950a9539ef25eb94ab4604dd6c4b0b5917a2",
  "jobs": [
   "ai agent eda support automation intern",
   "analog design methodology architect 19051",
@@ -17,6 +17,7 @@
   "applications engineering staff engineer sta primetime",
   "asic digital design architect",
   "asic digital design internship",
+  "asic digital design sr staff engineer",
   "asic digital design staff engineer 19979",
   "asic physical design staff engineer",
   "asic verification principal engineer",
@@ -36,6 +37,7 @@
   "master thesis internship lc vco gain calibration",
   "network cybersecurity engineer",
   "principal application engineer verification",
+  "principal digital verification engineer memory interface ip hbm ddr lpddr",
   "project engineering management sr staff engineer",
   "r d engineering architect",
   "r d engineering sr architect",
@@ -66,6 +68,7 @@
   "summer intern technical engineering 2027",
   "technical engineering intern 20202",
   "technical engineering intern 20203",
+  "technical engineering intern design verification internship",
   "zebu emulation product engineering internship"
  ]
 }
