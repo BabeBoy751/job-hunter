@@ -1,1 +1,44 @@
-{}
+{
+ "linkedin:4494238464": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4494238464",
+   "url": "https://eg.linkedin.com/jobs/view/frontend-ui-engineer-remote-at-yo-hr-consultancy-4494238464",
+   "title": "Frontend / UI Engineer - Remote",
+   "company": "YO HR Consultancy",
+   "location": "Egypt",
+   "description": "",
+   "posted_at": "2026-12-28T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-28T12:01:11.895668+00:00"
+ },
+ "linkedin:4506805055": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4506805055",
+   "url": "https://eg.linkedin.com/jobs/view/senior-ai-engineer-at-cleopatra-hospitals-group-4506805055",
+   "title": "Senior AI Engineer",
+   "company": "Cleopatra Hospitals Group",
+   "location": "Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-28T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-28T12:01:11.895588+00:00"
+ }
+}
