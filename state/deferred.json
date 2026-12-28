@@ -1,25 +1,4 @@
 {
- "linkedin:4494238464": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4494238464",
-   "url": "https://eg.linkedin.com/jobs/view/frontend-ui-engineer-remote-at-yo-hr-consultancy-4494238464",
-   "title": "Frontend / UI Engineer - Remote",
-   "company": "YO HR Consultancy",
-   "location": "Egypt",
-   "description": "",
-   "posted_at": "2026-12-28T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-28T14:00:51.884194+00:00"
- },
  "linkedin:4506814093": {
   "job": {
    "source": "linkedin",
@@ -38,7 +17,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-28T14:00:51.884222+00:00"
+  "attempts": 4,
+  "first": "2026-12-28T14:31:12.819420+00:00"
  }
 }
