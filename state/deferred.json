@@ -17,15 +17,15 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-28T13:00:49.862935+00:00"
+  "attempts": 4,
+  "first": "2026-12-28T13:26:07.980303+00:00"
  },
- "linkedin:4506805055": {
+ "linkedin:4506814093": {
   "job": {
    "source": "linkedin",
-   "source_id": "4506805055",
-   "url": "https://eg.linkedin.com/jobs/view/senior-ai-engineer-at-cleopatra-hospitals-group-4506805055",
-   "title": "Senior AI Engineer",
+   "source_id": "4506814093",
+   "url": "https://eg.linkedin.com/jobs/view/ai-engineer-at-cleopatra-hospitals-group-4506814093",
+   "title": "AI Engineer",
    "company": "Cleopatra Hospitals Group",
    "location": "Cairo, Egypt",
    "description": "",
@@ -38,7 +38,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-28T13:00:49.862981+00:00"
+  "attempts": 1,
+  "first": "2026-12-28T13:26:07.980241+00:00"
  }
 }
