@@ -17,8 +17,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-29T13:30:53.280606+00:00"
+  "attempts": 4,
+  "first": "2026-12-29T14:00:46.045349+00:00"
  },
  "linkedin:4505090431": {
   "job": {
@@ -38,8 +38,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-29T13:30:53.280656+00:00"
+  "attempts": 4,
+  "first": "2026-12-29T14:00:46.045386+00:00"
  },
  "linkedin:4505887243": {
   "job": {
@@ -59,28 +59,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-29T13:30:53.280687+00:00"
- },
- "linkedin:4507025240": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4507025240",
-   "url": "https://eg.linkedin.com/jobs/view/ai-ml-lead-at-ways-marketing-solutions-4507025240",
-   "title": "AI/ML Lead",
-   "company": "Ways Marketing Solutions",
-   "location": "Qesm 1st New Cairo, Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-29T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-29T13:30:53.280729+00:00"
+  "attempts": 4,
+  "first": "2026-12-29T14:00:46.045409+00:00"
  }
 }
