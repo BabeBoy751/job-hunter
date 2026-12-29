@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4507025240": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4507025240",
+   "url": "https://eg.linkedin.com/jobs/view/ai-ml-lead-at-ways-marketing-solutions-4507025240",
+   "title": "AI/ML Lead",
+   "company": "Ways Marketing Solutions",
+   "location": "Qesm 1st New Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-29T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-29T11:31:19.846583+00:00"
+ }
+}
