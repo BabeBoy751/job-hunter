@@ -1,4 +1,67 @@
 {
+ "linkedin:4496810856": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4496810856",
+   "url": "https://eg.linkedin.com/jobs/view/etic-sap-abap-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4496810856",
+   "title": "ETIC, SAP - ABAP Consultant - Associate",
+   "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-29T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-29T13:01:36.976644+00:00"
+ },
+ "linkedin:4505090431": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4505090431",
+   "url": "https://eg.linkedin.com/jobs/view/mid-level-full-stack-engineer-ai-native-at-drivenova-technologies-4505090431",
+   "title": "Mid-Level Full-Stack Engineer (AI Native)",
+   "company": "DriveNova Technologies",
+   "location": "New Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-29T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-29T13:01:36.976538+00:00"
+ },
+ "linkedin:4505887243": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4505887243",
+   "url": "https://eg.linkedin.com/jobs/view/technical-lead-integration-at-agility-4505887243",
+   "title": "Technical Lead Integration",
+   "company": "Agility",
+   "location": "Qesm El Maadi, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-29T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-29T13:01:36.976608+00:00"
+ },
  "linkedin:4507025240": {
   "job": {
    "source": "linkedin",
@@ -17,7 +80,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-29T12:30:44.493942+00:00"
+  "attempts": 4,
+  "first": "2026-12-29T13:01:36.976682+00:00"
  }
 }
