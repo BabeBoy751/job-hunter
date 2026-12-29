@@ -17,28 +17,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 1,
-  "first": "2026-12-29T08:30:56.925912+00:00"
- },
- "linkedin:4506693526": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4506693526",
-   "url": "https://eg.linkedin.com/jobs/view/senior-it-delivery-consultant-at-prometeia-4506693526",
-   "title": "Senior IT Delivery Consultant",
-   "company": "Prometeia",
-   "location": "Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-28T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 1,
-  "first": "2026-12-29T08:30:56.925864+00:00"
+  "attempts": 2,
+  "first": "2026-12-29T09:00:48.105444+00:00"
  }
 }
