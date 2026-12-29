@@ -17,50 +17,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 2,
-  "first": "2026-12-29T15:00:44.918484+00:00"
- },
- "linkedin:4496810856": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4496810856",
-   "url": "https://eg.linkedin.com/jobs/view/etic-sap-abap-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4496810856",
-   "title": "ETIC, SAP - ABAP Consultant - Associate",
-   "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-   "location": "Cairo, Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-29T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-29T15:00:44.918519+00:00"
- },
- "linkedin:4505090431": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4505090431",
-   "url": "https://eg.linkedin.com/jobs/view/mid-level-full-stack-engineer-ai-native-at-drivenova-technologies-4505090431",
-   "title": "Mid-Level Full-Stack Engineer (AI Native)",
-   "company": "DriveNova Technologies",
-   "location": "New Cairo, Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-29T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-29T15:00:44.918545+00:00"
+  "attempts": 3,
+  "first": "2026-12-29T15:30:49.473148+00:00"
  },
  "linkedin:4505098148": {
   "job": {
@@ -80,28 +38,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 2,
-  "first": "2026-12-29T15:00:44.918568+00:00"
- },
- "linkedin:4505887243": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4505887243",
-   "url": "https://eg.linkedin.com/jobs/view/technical-lead-integration-at-agility-4505887243",
-   "title": "Technical Lead Integration",
-   "company": "Agility",
-   "location": "Qesm El Maadi, Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-29T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 6,
-  "first": "2026-12-29T15:00:44.918586+00:00"
+  "attempts": 3,
+  "first": "2026-12-29T15:30:49.473366+00:00"
  }
 }
