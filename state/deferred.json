@@ -17,28 +17,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 3,
-  "first": "2026-12-29T15:30:49.473148+00:00"
- },
- "linkedin:4505098148": {
-  "job": {
-   "source": "linkedin",
-   "source_id": "4505098148",
-   "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-net-developer-asp-net-core-angular-at-barcloud-4505098148",
-   "title": "Senior Full Stack .NET Developer (ASP.NET Core & Angular)",
-   "company": "BarCloud",
-   "location": "Qesm El Nozha, Cairo, Egypt",
-   "description": "",
-   "posted_at": "2026-12-29T00:00:00",
-   "remote": null,
-   "city": null,
-   "level": null,
-   "track": null,
-   "years_required": null,
-   "missing_skills": [],
-   "extra_urls": []
-  },
-  "attempts": 3,
-  "first": "2026-12-29T15:30:49.473366+00:00"
+  "attempts": 4,
+  "first": "2026-12-29T16:01:16.880507+00:00"
  }
 }
