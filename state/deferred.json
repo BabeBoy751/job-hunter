@@ -1,4 +1,25 @@
 {
+ "linkedin:4483217687": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4483217687",
+   "url": "https://eg.linkedin.com/jobs/view/microsoft-365-consultant-at-dxc-technology-4483217687",
+   "title": "Microsoft 365 Consultant",
+   "company": "DXC Technology",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-29T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-29T14:31:15.900877+00:00"
+ },
  "linkedin:4496810856": {
   "job": {
    "source": "linkedin",
@@ -17,8 +38,8 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-29T14:00:46.045349+00:00"
+  "attempts": 5,
+  "first": "2026-12-29T14:31:15.900905+00:00"
  },
  "linkedin:4505090431": {
   "job": {
@@ -38,8 +59,29 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-29T14:00:46.045386+00:00"
+  "attempts": 5,
+  "first": "2026-12-29T14:31:15.900924+00:00"
+ },
+ "linkedin:4505098148": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4505098148",
+   "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-net-developer-asp-net-core-angular-at-barcloud-4505098148",
+   "title": "Senior Full Stack .NET Developer (ASP.NET Core & Angular)",
+   "company": "BarCloud",
+   "location": "Qesm El Nozha, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-29T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-29T14:31:15.900823+00:00"
  },
  "linkedin:4505887243": {
   "job": {
@@ -59,7 +101,7 @@
    "missing_skills": [],
    "extra_urls": []
   },
-  "attempts": 4,
-  "first": "2026-12-29T14:00:46.045409+00:00"
+  "attempts": 5,
+  "first": "2026-12-29T14:31:15.900940+00:00"
  }
 }
