@@ -261,7 +261,10 @@
   "company": "TP",
   "url": "https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4504515095",
   "sent_at": "2026-12-20T10:00:52.077250+00:00",
-  "message_id": "<179776085080.3841.2349842959311942134@jobhunter.local>"
+  "message_id": "<179776085080.3841.2349842959311942134@jobhunter.local>",
+  "urls": [
+   "https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4507023215"
+  ]
  },
  {
   "uid": "linkedin:4504515105",
@@ -439,7 +442,10 @@
   "company": "TP",
   "url": "https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4504577645",
   "sent_at": "2026-12-21T10:17:10.810047+00:00",
-  "message_id": "<179784822975.3238.9088361141446164736@jobhunter.local>"
+  "message_id": "<179784822975.3238.9088361141446164736@jobhunter.local>",
+  "urls": [
+   "https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4507025187"
+  ]
  },
  {
   "uid": "linkedin:4502878316",
@@ -1454,5 +1460,14 @@
   "url": "https://eg.linkedin.com/jobs/view/materials-science-expert-remote-at-yo-hr-consultancy-4505062172",
   "sent_at": "2026-12-29T09:31:04.443706+00:00",
   "message_id": "<179853666331.3372.792259727841283916@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4507021379",
+  "key": "ssc hr solutions|lead ai engineer generative ai azure ai platform",
+  "title": "Lead AI Engineer - Generative AI & Azure AI Platform",
+  "company": "SSC HR Solutions",
+  "url": "https://eg.linkedin.com/jobs/view/lead-ai-engineer-generative-ai-azure-ai-platform-at-ssc-hr-solutions-4507021379",
+  "sent_at": "2026-12-29T10:01:04.204899+00:00",
+  "message_id": "<179853846289.3099.7713127643349214444@jobhunter.local>"
  }
 ]
