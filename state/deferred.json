@@ -1,1 +1,23 @@
-{}
+{
+ "linkedin:4506529554": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4506529554",
+   "url": "https://eg.linkedin.com/jobs/view/odoo-developer-part-time-at-york-towers-4506529554",
+   "title": "Odoo Developer - Part time",
+   "company": "York Towers",
+   "location": "Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-30T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-30T17:30:56.948780+00:00"
+ }
+}
