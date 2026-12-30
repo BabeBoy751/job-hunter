@@ -1,1 +1,44 @@
-{}
+{
+ "linkedin:4507367608": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4507367608",
+   "url": "https://eg.linkedin.com/jobs/view/back-end-developer-at-qsource-4507367608",
+   "title": "Back End Developer",
+   "company": "Qsource",
+   "location": "Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-30T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-30T14:31:17.921929+00:00"
+ },
+ "linkedin:4507372746": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4507372746",
+   "url": "https://eg.linkedin.com/jobs/view/software-engineer-at-nivira-digital-solutions-4507372746",
+   "title": "Software Engineer",
+   "company": "Nivira Digital Solutions",
+   "location": "Markaz Tanta, Al Gharbiyah, Egypt",
+   "description": "",
+   "posted_at": "2026-12-30T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-30T14:31:17.921995+00:00"
+ }
+}
