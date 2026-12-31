@@ -1,10 +1,11 @@
 {
- "checked": "2026-12-31T06:01:25+00:00",
- "hash": "065be5d363f76935b0514159488e20a3ac879c1a5552f7741b25d464ac5dcb00",
+ "checked": "2026-12-31T09:31:03+00:00",
+ "hash": "4d6d01b37aa605d0f6e531aa66d6ca29f8e1471118f8217026aa5c6454cc37da",
  "jobs": [
   "ai agent eda support automation intern",
   "analog design methodology architect 19051",
   "analog design principal engineer 18339",
+  "analog design sr engineer",
   "analog mixed signal design and verification staff engineer pll",
   "analog mixed signal design apprenticeship",
   "analog mixed signal design engineer 19976",
@@ -21,6 +22,7 @@
   "asic digital design internship",
   "asic digital design sr staff engineer",
   "asic digital design staff engineer 19979",
+  "asic digital design verification engineer principal architect",
   "asic physical design staff engineer",
   "asic verification principal engineer",
   "asic verification sr staff engineer high speed interface",
