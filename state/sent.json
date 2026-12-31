@@ -1676,5 +1676,41 @@
   "url": "https://eg.linkedin.com/jobs/view/senior-android-developer-at-coptic-orphans-4505730691",
   "sent_at": "2026-12-31T15:00:42.133606+00:00",
   "message_id": "<179872924091.3319.11040405900376718783@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4505389111",
+  "key": "speedaf|development engineer",
+  "title": "Development Engineer",
+  "company": "Speedaf Egypt",
+  "url": "https://eg.linkedin.com/jobs/view/development-engineer-at-speedaf-egypt-4505389111",
+  "sent_at": "2026-12-31T17:00:53.790384+00:00",
+  "message_id": "<179873645206.3086.16624226814547075126@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4491312859",
+  "key": "hitachi rail|java software engineer",
+  "title": "Java Software Engineer",
+  "company": "Hitachi Rail",
+  "url": "https://eg.linkedin.com/jobs/view/java-software-engineer-at-hitachi-rail-4491312859",
+  "sent_at": "2026-12-31T17:00:55.543029+00:00",
+  "message_id": "<179873645379.3086.9942011821743069151@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4507507018",
+  "key": "stochastic|junior quantitative python engineer",
+  "title": "Junior Quantitative Python Engineer",
+  "company": "Stochastic",
+  "url": "https://eg.linkedin.com/jobs/view/junior-quantitative-python-engineer-at-stochastic-4507507018",
+  "sent_at": "2026-12-31T17:00:56.669420+00:00",
+  "message_id": "<179873645554.3086.16788261975823390882@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4506582293",
+  "key": "axis|frontend developer",
+  "title": "Frontend Developer",
+  "company": "Axis",
+  "url": "https://eg.linkedin.com/jobs/view/frontend-developer-at-axis-4506582293",
+  "sent_at": "2026-12-31T17:00:57.951724+00:00",
+  "message_id": "<179873645667.3086.9948327415874640912@jobhunter.local>"
  }
 ]

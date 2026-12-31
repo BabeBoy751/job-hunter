@@ -1,1 +1,107 @@
-{}
+{
+ "linkedin:4455895502": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4455895502",
+   "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-engineer-apac-emea-at-deel-4455895502",
+   "title": "Senior Full Stack Engineer - APAC/EMEA",
+   "company": "Deel",
+   "location": "Egypt",
+   "description": "",
+   "posted_at": "2026-12-31T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-31T17:00:52.013306+00:00"
+ },
+ "linkedin:4499395077": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4499395077",
+   "url": "https://eg.linkedin.com/jobs/view/software-engineer-eda-ai-optimization-systems-at-siemens-eda-siemens-digital-industries-software-4499395077",
+   "title": "Software Engineer, EDA AI Optimization Systems",
+   "company": "Siemens EDA (Siemens Digital Industries Software)",
+   "location": "Qesm 2nd New Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-31T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-31T17:00:52.013242+00:00"
+ },
+ "linkedin:4505742871": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4505742871",
+   "url": "https://eg.linkedin.com/jobs/view/full-stack-engineer-at-loynova-4505742871",
+   "title": "Full Stack Engineer",
+   "company": "Loynova",
+   "location": "Giza, Al Jizah, Egypt",
+   "description": "",
+   "posted_at": "2026-12-31T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-31T17:00:52.013350+00:00"
+ },
+ "linkedin:4507582643": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4507582643",
+   "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-at-geidea-4507582643",
+   "title": "Senior Frontend Developer",
+   "company": "geidea",
+   "location": "New Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-31T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-31T17:00:52.013439+00:00"
+ },
+ "linkedin:4507590152": {
+  "job": {
+   "source": "linkedin",
+   "source_id": "4507590152",
+   "url": "https://eg.linkedin.com/jobs/view/front-end-developer-react-next-js-%E2%80%93-ai-assisted-development-at-samtech-me-group-4507590152",
+   "title": "Front-End Developer (React / Next.js) – AI-Assisted Development",
+   "company": "SamTech ME Group",
+   "location": "New Cairo, Cairo, Egypt",
+   "description": "",
+   "posted_at": "2026-12-31T00:00:00",
+   "remote": null,
+   "city": null,
+   "level": null,
+   "track": null,
+   "years_required": null,
+   "missing_skills": [],
+   "extra_urls": []
+  },
+  "attempts": 1,
+  "first": "2026-12-31T17:00:52.013418+00:00"
+ }
+}
