@@ -1721,5 +1721,50 @@
   "url": "https://jobs.workable.com/view/ukETuf2sWSxgh6BQLcTuhH/remote-staff-ai-engineer-in-egypt-at-cognna",
   "sent_at": "2026-12-31T17:30:48.705402+00:00",
   "message_id": "<179873824736.3322.9019008675766066484@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4455895502",
+  "key": "deel|senior full stack engineer apac emea",
+  "title": "Senior Full Stack Engineer - APAC/EMEA",
+  "company": "Deel",
+  "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-engineer-apac-emea-at-deel-4455895502",
+  "sent_at": "2026-12-31T19:31:12.161399+00:00",
+  "message_id": "<179874546921.3799.15149389339269853788@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4505742871",
+  "key": "loynova|full stack engineer",
+  "title": "Full Stack Engineer",
+  "company": "Loynova",
+  "url": "https://eg.linkedin.com/jobs/view/full-stack-engineer-at-loynova-4505742871",
+  "sent_at": "2026-12-31T19:31:13.397164+00:00",
+  "message_id": "<179874547216.3799.3986832909627182965@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4499395077",
+  "key": "siemens eda siemens digital industries software|software engineer eda ai optimization systems",
+  "title": "Software Engineer, EDA AI Optimization Systems",
+  "company": "Siemens EDA (Siemens Digital Industries Software)",
+  "url": "https://eg.linkedin.com/jobs/view/software-engineer-eda-ai-optimization-systems-at-siemens-eda-siemens-digital-industries-software-4499395077",
+  "sent_at": "2026-12-31T19:31:16.495246+00:00",
+  "message_id": "<179874547340.3799.6592335050673440125@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4507582643",
+  "key": "geidea|senior frontend developer",
+  "title": "Senior Frontend Developer",
+  "company": "geidea",
+  "url": "https://eg.linkedin.com/jobs/view/senior-frontend-developer-at-geidea-4507582643",
+  "sent_at": "2026-12-31T19:31:17.763678+00:00",
+  "message_id": "<179874547649.3799.1126881599328835044@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4507590152",
+  "key": "samtech me|front end developer react next js ai assisted development",
+  "title": "Front-End Developer (React / Next.js) – AI-Assisted Development",
+  "company": "SamTech ME Group",
+  "url": "https://eg.linkedin.com/jobs/view/front-end-developer-react-next-js-%E2%80%93-ai-assisted-development-at-samtech-me-group-4507590152",
+  "sent_at": "2026-12-31T19:31:20.592643+00:00",
+  "message_id": "<179874547776.3799.12388887748892263017@jobhunter.local>"
  }
 ]
