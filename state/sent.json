@@ -444,7 +444,8 @@
   "sent_at": "2026-12-21T10:17:10.810047+00:00",
   "message_id": "<179784822975.3238.9088361141446164736@jobhunter.local>",
   "urls": [
-   "https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4507025187"
+   "https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4507025187",
+   "https://eg.linkedin.com/jobs/view/artificial-intelligence-engineer-at-tp-4507581640"
   ]
  },
  {
@@ -1720,7 +1721,10 @@
   "company": "COGNNA",
   "url": "https://jobs.workable.com/view/ukETuf2sWSxgh6BQLcTuhH/remote-staff-ai-engineer-in-egypt-at-cognna",
   "sent_at": "2026-12-31T17:30:48.705402+00:00",
-  "message_id": "<179873824736.3322.9019008675766066484@jobhunter.local>"
+  "message_id": "<179873824736.3322.9019008675766066484@jobhunter.local>",
+  "urls": [
+   "https://eg.linkedin.com/jobs/view/staff-ai-engineer-at-cognna-4507827033"
+  ]
  },
  {
   "uid": "linkedin:4455895502",
