@@ -60,7 +60,10 @@
   "company": "nsave",
   "url": "https://eg.linkedin.com/jobs/view/support-operations-engineer-egypt-at-nsave-4502093331",
   "sent_at": "2026-12-18T18:50:09.270476+00:00",
-  "message_id": "<179761980837.3089.9341205975459695691@jobhunter.local>"
+  "message_id": "<179761980837.3089.9341205975459695691@jobhunter.local>",
+  "urls": [
+   "https://eg.linkedin.com/jobs/view/support-operations-engineer-egypt-at-nsave-4506790341"
+  ]
  },
  {
   "uid": "linkedin:4485811570",
@@ -1789,5 +1792,41 @@
   "url": "https://eg.linkedin.com/jobs/view/senior-ai-engineer-applied-scientist-ai-driven-eda-optimization-at-siemens-eda-siemens-digital-industries-software-4499382644",
   "sent_at": "2027-01-01T06:01:26.377105+00:00",
   "message_id": "<179878328550.3109.5409651902254469915@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4499722329",
+  "key": "siemens eda siemens digital industries software|c senior software engineer",
+  "title": "C++ Senior Software Engineer",
+  "company": "Siemens EDA (Siemens Digital Industries Software)",
+  "url": "https://eg.linkedin.com/jobs/view/c%2B%2B-senior-software-engineer-at-siemens-eda-siemens-digital-industries-software-4499722329",
+  "sent_at": "2027-01-01T14:01:07.194336+00:00",
+  "message_id": "<179881206530.3121.13495949893756551424@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4507813560",
+  "key": "cognna|senior full stack engineer 3 months contract",
+  "title": "Senior Full-Stack Engineer - 3-Months Contract",
+  "company": "COGNNA",
+  "url": "https://eg.linkedin.com/jobs/view/senior-full-stack-engineer-3-months-contract-at-cognna-4507813560",
+  "sent_at": "2027-01-01T14:01:08.247512+00:00",
+  "message_id": "<179881206719.3121.13189957566885948251@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4392443474",
+  "key": "bcg x|forward deployed ai engineer bcg x",
+  "title": "Forward Deployed AI Engineer, Egypt - BCG X",
+  "company": "BCG X",
+  "url": "https://eg.linkedin.com/jobs/view/forward-deployed-ai-engineer-egypt-bcg-x-at-bcg-x-4392443474",
+  "sent_at": "2027-01-01T14:01:09.348743+00:00",
+  "message_id": "<179881206825.3121.15166283631575264682@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4507827027",
+  "key": "cognna|senior data engineer 3 months contract",
+  "title": "Senior Data Engineer - 3-months Contract",
+  "company": "COGNNA",
+  "url": "https://eg.linkedin.com/jobs/view/senior-data-engineer-3-months-contract-at-cognna-4507827027",
+  "sent_at": "2027-01-01T14:01:10.477352+00:00",
+  "message_id": "<179881206935.3121.189329540122082213@jobhunter.local>"
  }
 ]
