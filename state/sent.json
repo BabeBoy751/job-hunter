@@ -263,7 +263,8 @@
   "sent_at": "2026-12-20T10:00:52.077250+00:00",
   "message_id": "<179776085080.3841.2349842959311942134@jobhunter.local>",
   "urls": [
-   "https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4507023215"
+   "https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4507023215",
+   "https://eg.linkedin.com/jobs/view/machine-learning-engineer-at-tp-4507576831"
   ]
  },
  {
@@ -1770,5 +1771,23 @@
   "url": "https://eg.linkedin.com/jobs/view/front-end-developer-react-next-js-%E2%80%93-ai-assisted-development-at-samtech-me-group-4507590152",
   "sent_at": "2026-12-31T19:31:20.592643+00:00",
   "message_id": "<179874547776.3799.12388887748892263017@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4507599033",
+  "key": "geidea|lead frontend engineer",
+  "title": "Lead Frontend Engineer",
+  "company": "geidea",
+  "url": "https://eg.linkedin.com/jobs/view/lead-frontend-engineer-at-geidea-4507599033",
+  "sent_at": "2027-01-01T06:01:25.501863+00:00",
+  "message_id": "<179878328440.3109.7610943810381951682@jobhunter.local>"
+ },
+ {
+  "uid": "linkedin:4499382644",
+  "key": "siemens eda siemens digital industries software|senior ai engineer applied scientist ai driven eda optimization",
+  "title": "Senior AI Engineer / Applied Scientist, AI-Driven EDA Optimization",
+  "company": "Siemens EDA (Siemens Digital Industries Software)",
+  "url": "https://eg.linkedin.com/jobs/view/senior-ai-engineer-applied-scientist-ai-driven-eda-optimization-at-siemens-eda-siemens-digital-industries-software-4499382644",
+  "sent_at": "2027-01-01T06:01:26.377105+00:00",
+  "message_id": "<179878328550.3109.5409651902254469915@jobhunter.local>"
  }
 ]
