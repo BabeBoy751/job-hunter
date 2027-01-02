@@ -1,45 +1,5 @@
 [
  {
-  "time": "2026-12-27T17:50:52+02:00",
-  "sources": {
-   "linkedin": {
-    "fetched": 0,
-    "blocked": 0,
-    "errors": 0,
-    "skipped": "backoff"
-   },
-   "workable": {
-    "fetched": 1,
-    "blocked": 0,
-    "errors": 0
-   },
-   "ats": {
-    "fetched": 11,
-    "blocked": 0,
-    "errors": 0
-   },
-   "careers": {
-    "fetched": 0,
-    "blocked": 0,
-    "errors": 0
-   }
-  },
-  "new": 1,
-  "kept": 0,
-  "sent": 0,
-  "pending": 0,
-  "followups": 0,
-  "errors": [],
-  "cv_made": 0,
-  "cv_llm_failed": 0,
-  "cv_other_failed": 0,
-  "deferred": 0,
-  "failed_companies": [
-   "Objects (objects.ws)"
-  ],
-  "pending_queue": 0
- },
- {
   "time": "2026-12-27T18:00:42+02:00",
   "sources": {
    "linkedin": {
@@ -7918,6 +7878,46 @@
   "cv_other_failed": 0,
   "deferred": 0,
   "failed_companies": [],
+  "pending_queue": 0
+ },
+ {
+  "time": "2027-01-02T08:01:07+02:00",
+  "sources": {
+   "linkedin": {
+    "fetched": 0,
+    "blocked": 1,
+    "errors": 0
+   },
+   "workable": {
+    "fetched": 1,
+    "blocked": 0,
+    "errors": 0
+   },
+   "ats": {
+    "fetched": 9,
+    "blocked": 0,
+    "errors": 0
+   },
+   "careers": {
+    "fetched": 0,
+    "blocked": 0,
+    "errors": 0
+   }
+  },
+  "new": 1,
+  "kept": 0,
+  "sent": 0,
+  "pending": 0,
+  "followups": 0,
+  "errors": [],
+  "cv_made": 0,
+  "cv_llm_failed": 0,
+  "cv_other_failed": 0,
+  "deferred": 0,
+  "failed_companies": [
+   "Objects (objects.ws)",
+   "Valeo Egypt"
+  ],
   "pending_queue": 0
  }
 ]
